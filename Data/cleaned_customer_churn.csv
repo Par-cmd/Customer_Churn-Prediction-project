@@ -1,0 +1,1201 @@
+customer_id,gender,age,city,subscription_type,signup_date,monthly_income,tenure_months,monthly_spend,support_calls,late_payments,payment_method,churn
+C10753,Female,41.0,Mumbai,Standard,04-07-24,81435.0,46.5,2053.68,3,1,Credit Card,0
+C10582,Male,19.0,Udaipur,Basic,19-03-24,39289.0,19.8,2932.83,1,2,Credit Card,0
+C10548,Male,26.0,Mumbai,Premium,08-02-21,47025.0,15.3,1640.51,2,2,Credit Card,0
+C10113,Male,34.0,Mumbai,Premium,04-11-24,26658.0,19.6,3260.38,3,2,Upi,1
+C10174,Female,37.0,Udaipur,Premium,29-09-22,50402.0,9.8,4819.44,6,1,Debit Card,0
+C10420,Male,41.0,Mumbai,Standard,30-07-22,47380.0,39.9,3280.95,8,0,Upi,0
+C10309,Female,48.0,Jaipur,Basic,17-10-24,138539.0,6.9,2379.88,2,2,Credit Card,0
+C10998,Female,51.0,Pune,Standard,25-10-22,71955.0,7.9,1770.91,5,1,Upi,1
+C10413,Female,43.0,Udaipur,Premium,16-09-23,57182.0,35.9,3241.89,0,0,Credit Card,1
+C11054,Female,51.0,Jodhpur,Basic,26-02-24,71552.0,20.3,4075.76,2,1,Debit Card,0
+C11171,Female,40.0,Jodhpur,Standard,not_available,29701.0,6.8,1499.36,3,3,Credit Card,1
+C10275,Female,32.0,Ahmedabad,Basic,09-12-25,22634.0,5.8,2129.13,3,1,Upi,0
+C10771,Female,25.0,Ahmedabad,Premium,26-03-22,26101.0,36.8,2309.71,4,1,Credit Card,0
+C11135,Male,37.0,Jodhpur,Basic,23-12-21,61572.0,22.4,2797.72,3,0,Upi,0
+C10415,Female,33.0,Jaipur,Premium,27-05-23,34271.0,46.9,1144.6,1,0,Upi,0
+C10478,Female,45.0,Jaipur,Premium,25-09-21,44491.0,12.8,1076.56,1,1,Upi,1
+C10609,Female,43.0,Jaipur,Premium,08-12-21,42965.0,11.2,2566.06,2,1,Upi,0
+C10168,Male,36.0,Mumbai,Premium,07-12-23,38427.0,23.1,1855.7,1,1,Bank Transfer,0
+C10332,Male,33.0,Udaipur,Basic,27-05-24,68265.0,23.9,1807.35,4,0,Debit Card,0
+C10933,Male,31.0,Jaipur,Premium,27-11-25,26148.0,1.9,2428.02,1,1,Credit Card,0
+C10490,Female,35.0,Udaipur,Premium,14-07-23,31761.0,87.3,3540.12,1,0,Bank Transfer,0
+C10906,Male,24.0,Jaipur,Premium,12-04-25,62263.0,47.8,2197.77,4,1,,0
+C11073,Male,39.0,Ahmedabad,Premium,20-10-21,69629.0,12.4,765.16,2,0,Credit Card,0
+C10128,Female,32.0,Udaipur,Basic,05-10-23,16942.0,19.7,1427.91,3,0,Credit Card,0
+C10107,Female,31.0,Jaipur,Basic,01-04-22,35256.0,9.4,1777.86,1,1,Bank Transfer,0
+C11136,Female,30.0,Jaipur,Standard,28-09-24,54056.0,3.6,1528.28,1,2,Bank Transfer,0
+C10043,Male,44.0,Pune,Standard,12-09-21,95451.0,21.8,1138.28,5,3,Credit Card,1
+C11168,Male,27.0,Mumbai,Basic,17-08-24,12290.0,25.9,949.19,3,1,Debit Card,0
+C10327,Female,24.0,Udaipur,Premium,03-03-24,33723.0,61.5,2187.46,1,0,,0
+C10610,Female,36.0,Ahmedabad,Basic,13-09-23,102865.0,14.5,2637.86,3,1,Bank Transfer,0
+C10596,Female,35.0,Jodhpur,Premium,09-06-21,71155.0,16.4,2441.46,1,2,Credit Card,1
+C10631,Male,35.0,Jodhpur,Basic,23-04-24,68501.0,22.4,1425.95,5,3,Credit Card,1
+C11011,Female,33.0,Jodhpur,Basic,02-12-24,27271.0,41.5,1670.89,5,2,Upi,1
+C10534,Male,35.0,Mumbai,Basic,12-04-25,24677.0,24.1,3007.23,1,1,Bank Transfer,0
+C10597,Female,34.0,Udaipur,Premium,10-12-21,13846.0,2.7,5304.0,3,1,Credit Card,0
+C10220,Female,22.0,Delhi,Basic,26-04-23,51764.0,6.0,1842.11,3,1,Credit Card,0
+C10911,Female,30.0,Mumbai,Premium,25-07-25,110219.0,7.8,2815.05,1,0,Bank Transfer,0
+C10198,Male,31.0,Jaipur,Basic,01-09-25,,8.1,1956.09,3,1,Upi,0
+C10743,Female,30.0,Ahmedabad,Standard,22-12-21,37470.0,7.8,3632.2,5,1,Upi,0
+C10985,Male,39.0,Pune,Basic,23-10-25,62384.0,13.0,1846.52,4,1,Debit Card,0
+C10231,Male,50.0,Udaipur,Standard,10-05-21,37386.0,8.5,2254.63,2,0,Debit Card,0
+C10865,Female,37.0,Ahmedabad,Premium,30-09-23,20554.0,11.9,1611.12,1,0,Debit Card,0
+C11088,Female,30.0,Mumbai,Basic,21-11-22,43849.0,12.0,1758.61,1,1,Upi,0
+C10715,Male,30.0,Udaipur,Premium,06-07-23,74161.0,34.5,2172.53,1,0,Debit Card,0
+C10306,Male,23.0,Pune,Basic,20-11-21,41780.0,14.5,4739.49,2,2,Credit Card,1
+C10101,Female,40.0,Mumbai,Standard,26-11-23,95207.0,9.0,4396.31,1,2,Bank Transfer,0
+C10438,Male,35.0,Udaipur,Basic,10-07-22,43755.0,7.2,6078.47,2,1,Credit Card,0
+C10078,Male,45.0,Udaipur,Basic,27-12-22,82571.0,44.3,2083.54,2,0,Credit Card,0
+C11163,Male,24.0,Udaipur,Premium,04-08-25,,9.3,1354.12,1,2,Debit Card,1
+C10049,Female,40.0,Udaipur,Premium,22-02-21,54153.0,16.4,2695.73,4,2,Credit Card,1
+C10936,Female,30.0,Jaipur,Premium,02-08-25,78319.0,72.0,3981.66,1,0,Credit Card,0
+C10736,Female,46.0,Mumbai,Premium,14-03-21,37385.0,24.2,4040.12,4,0,Upi,0
+C10243,Male,23.0,Delhi,Premium,18-04-22,58307.0,23.3,2293.23,2,2,Bank Transfer,0
+C10868,Female,21.0,Udaipur,Premium,28-04-25,34262.0,16.1,2050.42,4,1,Bank Transfer,0
+C11096,Male,28.0,Mumbai,Basic,17-07-24,27885.0,36.6,1130.13,1,0,Bank Transfer,0
+C10937,Female,43.0,Udaipur,Premium,05-04-24,21221.0,21.1,105.86,3,3,Upi,0
+C10381,Female,36.0,Pune,Premium,29-06-24,72149.0,21.1,2307.37,2,2,Credit Card,0
+C10767,Male,35.0,Jaipur,Basic,28-02-22,53131.0,3.0,1270.49,1,2,Upi,0
+C10063,Female,29.0,Mumbai,Basic,23-01-22,35305.0,25.6,5440.41,5,0,Debit Card,0
+C10323,Female,32.0,Jodhpur,Basic,01-08-21,41271.0,3.7,4889.82,2,1,Bank Transfer,0
+C10044,Male,48.0,Udaipur,Premium,25-10-25,54452.0,19.8,3132.15,4,2,Upi,0
+C10943,Female,22.0,Delhi,Basic,07-10-22,24543.0,23.5,1695.85,0,0,Upi,1
+C11098,Female,34.0,Jodhpur,Basic,25-12-24,40991.0,10.0,4657.5,1,2,Bank Transfer,1
+C10482,Female,28.0,Udaipur,Basic,21-10-25,40824.0,11.6,1020.5,2,2,Credit Card,0
+C10575,Male,46.0,Jaipur,Premium,09-05-24,28470.0,13.6,2146.97,1,1,Upi,0
+C10254,Male,30.0,Udaipur,Basic,18-03-24,36189.0,15.5,3765.26,2,5,Credit Card,0
+C10529,Female,45.0,Jaipur,Standard,26-09-24,43423.0,38.9,5662.47,1,2,Credit Card,0
+C10286,Female,36.0,Pune,Premium,15-10-22,50491.0,19.7,,3,1,Bank Transfer,0
+C10992,Male,35.0,Pune,Basic,10-09-22,54585.0,25.5,3198.08,2,2,Upi,0
+C10123,Male,33.0,Ahmedabad,Basic,15-11-25,86050.0,5.7,2623.8,3,1,Credit Card,1
+C10076,Female,22.0,Udaipur,Premium,08-11-21,14244.0,14.5,2265.02,2,0,Debit Card,0
+C10218,Male,35.0,Jodhpur,Standard,21-11-25,30797.0,9.9,1608.38,1,0,Credit Card,0
+C11110,Female,38.0,Ahmedabad,Basic,18-11-24,82553.0,41.9,1906.89,3,2,Debit Card,0
+C10545,Male,35.0,Delhi,Basic,12-09-24,32113.0,31.8,2543.44,4,0,Credit Card,0
+C10292,Female,45.0,Jodhpur,Basic,28-07-24,23608.0,26.6,2159.38,4,2,Upi,0
+C10701,Female,41.0,Pune,Basic,08-02-25,81553.0,24.2,1415.05,3,1,,0
+C11187,Male,29.0,Udaipur,Premium,19-01-22,34797.0,55.5,1606.37,1,2,Bank Transfer,0
+C10844,Male,22.0,Jodhpur,Basic,28-08-23,46281.0,6.6,3959.6,3,2,Credit Card,1
+C10363,Male,35.0,Pune,Premium,26-12-23,23235.0,21.5,4511.75,0,0,Upi,0
+C10811,Male,39.0,Jodhpur,Basic,25-11-21,29379.0,,1984.78,3,3,Credit Card,0
+C10754,Female,40.0,Delhi,Basic,28-06-23,47761.0,33.9,5732.34,2,1,Credit Card,1
+C10266,Male,39.0,Udaipur,Basic,05-01-24,77292.0,15.0,3225.33,1,1,Upi,0
+C10904,Female,35.0,Jodhpur,Premium,21-05-23,67927.0,37.2,3088.72,4,2,Credit Card,0
+C10958,Female,51.0,Delhi,Standard,02-08-24,30589.0,16.1,2773.95,2,0,Credit Card,0
+C10590,Male,50.0,Jodhpur,Basic,08-10-25,59324.0,28.9,2001.35,2,4,Bank Transfer,0
+C10474,Female,42.0,Mumbai,Basic,07-07-24,55152.0,12.7,2841.21,4,0,Credit Card,1
+C10233,Female,37.0,Jodhpur,Basic,09-02-23,36428.0,20.0,2062.98,5,1,Debit Card,0
+C10070,Male,36.0,Jaipur,Standard,17-03-25,,66.6,1871.34,1,0,Credit Card,0
+C10566,Female,20.0,Mumbai,Premium,01-11-23,,30.0,1729.68,2,1,Upi,1
+C10023,Female,35.0,Udaipur,Basic,15-03-21,72525.0,40.8,2949.18,3,1,Debit Card,0
+C10155,Male,22.0,Udaipur,Standard,11-10-24,41041.0,20.1,,1,2,Credit Card,0
+C10707,Female,49.0,Pune,Premium,13-07-25,61281.0,41.4,3355.28,2,0,Credit Card,0
+C10058,Female,49.0,Delhi,Standard,22-01-21,21786.0,13.5,1121.38,4,1,Bank Transfer,0
+C10428,Male,38.0,Mumbai,Basic,27-03-23,60044.0,12.2,3226.93,2,0,Debit Card,0
+C11008,Male,35.0,Udaipur,Premium,11-07-23,64831.0,11.3,792.08,3,1,Credit Card,0
+C11057,Female,31.0,Udaipur,Premium,25-02-22,25815.0,16.2,4140.41,4,1,Upi,0
+C10342,Male,24.0,Udaipur,Basic,06-07-23,34166.0,22.3,2595.12,1,3,Upi,0
+C10629,Female,35.0,Jaipur,Premium,03-10-21,58394.0,15.5,1188.64,4,3,Upi,0
+C10081,Female,23.0,Jodhpur,Standard,24-01-23,24776.0,20.9,1778.25,1,0,Debit Card,0
+C11127,Female,30.0,Udaipur,Premium,16-05-25,32102.0,10.0,581.16,5,1,Upi,0
+C11115,Female,45.0,Delhi,Basic,24-02-24,83982.0,1.0,3506.72,2,2,Credit Card,0
+C10667,Female,41.0,Jodhpur,Standard,13-09-22,52095.0,9.5,935.66,2,1,Credit Card,0
+C11052,Female,34.0,Udaipur,Standard,24-06-22,27265.0,16.5,3928.66,3,0,Upi,0
+C10551,Male,29.0,Ahmedabad,Basic,24-12-23,41495.0,44.4,2196.57,3,1,Upi,0
+C10772,Female,30.0,Ahmedabad,Premium,04-07-24,26170.0,13.2,2300.52,2,0,Credit Card,0
+C10196,Female,35.0,Udaipur,Basic,10-10-22,102231.0,21.5,5232.16,3,1,Upi,0
+C11183,Female,39.0,Jodhpur,Standard,23-02-22,18208.0,36.9,,2,2,Bank Transfer,0
+C10308,Male,24.0,Jaipur,Standard,29-10-25,75174.0,19.1,2613.75,2,0,Upi,0
+C10170,Female,43.0,Pune,Premium,20-01-23,43577.0,24.1,2703.39,0,0,Upi,1
+C10240,Male,29.0,Ahmedabad,Standard,26-08-24,39160.0,38.0,,3,1,Credit Card,0
+C10051,Male,53.0,Jaipur,Premium,11-04-21,48495.0,27.4,2029.86,5,2,Credit Card,0
+C10969,Female,50.0,Udaipur,Basic,11-07-25,55381.0,27.2,2413.36,3,1,Bank Transfer,0
+C10713,Female,31.0,Ahmedabad,Premium,21-04-21,30926.0,13.9,1037.01,4,1,Credit Card,0
+C10944,Male,38.0,Ahmedabad,Basic,25-01-25,34974.0,6.5,1560.19,1,1,Debit Card,0
+C10738,Male,19.0,Udaipur,Premium,13-10-24,42571.0,16.1,1440.06,3,2,Upi,0
+C11150,Male,40.0,Udaipur,Standard,20-02-23,23061.0,20.4,1608.7,2,0,Credit Card,0
+C11196,Male,41.0,Jaipur,Basic,09-03-23,24583.0,20.5,1682.74,3,2,Upi,0
+C10672,Female,43.0,Ahmedabad,Basic,01-04-24,26891.0,10.8,2227.62,3,0,Credit Card,1
+C11143,Female,36.0,Udaipur,Premium,03-12-22,74401.0,,4463.08,3,0,Credit Card,0
+C10839,Female,47.0,Pune,Premium,20-09-23,19405.0,8.0,2017.85,3,1,Credit Card,0
+C10054,Female,35.0,Delhi,Basic,19-05-23,66740.0,25.5,1208.2,3,2,Upi,0
+C10677,Male,55.0,Jaipur,Basic,05-04-24,45908.0,24.2,1776.71,3,2,Upi,0
+C10730,Female,21.0,Mumbai,Premium,21-10-21,74074.0,29.3,3730.68,1,1,Credit Card,0
+C10630,Female,35.0,Jaipur,Basic,09-03-22,42984.0,26.6,1671.02,4,2,Bank Transfer,0
+C10056,Female,41.0,Jaipur,Premium,24-12-25,,11.8,907.05,1,0,Bank Transfer,0
+C10086,Male,35.0,Pune,Standard,04-01-23,25642.0,27.3,2233.77,1,0,Credit Card,0
+C10649,Female,34.0,Jaipur,Basic,16-05-22,38445.0,16.4,8704.69,3,0,Debit Card,0
+C10277,Male,19.0,Jaipur,Standard,27-02-24,58167.0,37.7,2470.32,3,0,Credit Card,0
+C10109,Female,30.0,Pune,Premium,10-12-21,40962.0,9.2,4513.6,4,1,Debit Card,0
+C10613,Male,20.0,Jaipur,Basic,15-12-24,46237.0,11.4,2296.63,1,0,Bank Transfer,0
+C10855,Female,35.0,Delhi,Basic,04-06-25,31832.0,10.8,1904.15,3,3,Bank Transfer,1
+C10953,Female,39.0,Pune,Premium,07-01-23,74594.0,20.4,709.72,3,1,Bank Transfer,0
+C10318,Female,22.0,Pune,Premium,16-06-23,36732.0,28.5,4335.65,2,0,Upi,0
+C10989,Male,34.0,Jaipur,Premium,02-06-24,-10000.0,14.7,6077.97,0,0,Credit Card,0
+C10572,Male,24.0,Jaipur,Premium,26-07-21,45004.0,35.2,2620.73,3,3,Debit Card,0
+C10247,Female,24.0,Mumbai,Basic,17-03-25,22192.0,17.1,4920.74,0,3,Upi,0
+C11090,Male,33.0,Udaipur,Basic,25-12-24,39070.0,13.6,2550.72,1,2,Credit Card,0
+C10573,Male,28.0,Udaipur,Basic,26-01-25,94615.0,50.0,1157.12,2,0,Bank Transfer,0
+C10265,Male,35.0,Mumbai,Standard,20-09-21,89050.0,20.2,1666.43,3,1,Debit Card,0
+C10660,Male,29.0,Udaipur,Basic,06-12-22,51340.0,40.1,644.53,2,3,Credit Card,0
+C11124,Female,55.0,Mumbai,Premium,06-04-21,37590.0,9.8,4902.06,2,3,Bank Transfer,0
+C10429,Male,45.0,Jaipur,Standard,16-08-22,53739.0,25.3,998.8,4,2,Credit Card,1
+C10485,Female,19.0,Jaipur,Basic,13-06-24,57482.0,14.5,3198.87,3,1,Debit Card,0
+C10514,Male,36.0,Udaipur,Premium,06-02-23,28035.0,18.7,1584.88,4,0,Credit Card,0
+C10427,Female,43.0,Delhi,Premium,07-08-22,64638.0,8.8,1864.59,3,0,Upi,0
+C10711,Female,23.0,Udaipur,Basic,13-04-22,48654.0,28.2,2793.4,0,4,Upi,1
+C10838,Female,49.0,Udaipur,Basic,09-05-23,37944.0,34.7,2348.05,1,2,Bank Transfer,0
+C10297,Male,35.0,Pune,Premium,13-10-24,31230.0,12.5,2962.7,4,2,Debit Card,0
+C11156,Female,40.0,Ahmedabad,Premium,17-12-23,25257.0,7.3,1506.46,1,1,Credit Card,0
+C10777,Female,32.0,Delhi,Premium,18-06-25,29688.0,45.0,2752.88,4,3,Credit Card,0
+C10841,Female,30.0,Mumbai,Basic,13-08-21,23897.0,,1647.3,1,2,Credit Card,0
+C10759,Female,42.0,Delhi,Premium,15-07-23,45940.0,7.8,5010.33,5,1,Credit Card,0
+C10617,Female,48.0,Jaipur,Premium,27-08-25,57057.0,14.8,1199.92,2,1,Bank Transfer,0
+C10333,Male,52.0,Udaipur,Basic,25-02-22,22935.0,,2317.91,0,2,Upi,1
+C10382,Female,25.0,Ahmedabad,Basic,04-09-23,21382.0,1.0,3276.06,3,1,Debit Card,0
+C10290,Male,43.0,Jaipur,Standard,17-10-23,26916.0,23.0,2640.31,3,1,Upi,1
+C11030,Female,26.0,Jaipur,Premium,06-09-21,37962.0,32.4,1359.0,2,0,Credit Card,0
+C11145,Male,25.0,Jaipur,Basic,04-03-21,42085.0,17.4,5058.31,2,0,Upi,0
+C10918,Female,44.0,Pune,Basic,09-03-23,32403.0,13.3,2356.58,2,0,Upi,0
+C10940,Female,27.0,Udaipur,Basic,05-01-23,27301.0,18.1,4549.67,0,0,Upi,0
+C10808,Male,46.0,Jaipur,Premium,21-02-21,89125.0,37.5,1965.88,4,0,Debit Card,0
+C10221,Male,41.0,Udaipur,Premium,08-01-24,52563.0,17.5,3763.71,3,2,Upi,0
+C10192,Male,22.0,Pune,Basic,25-02-22,28101.0,14.6,4390.68,3,0,Credit Card,0
+C10367,Male,35.0,Jodhpur,Basic,10-05-21,55851.0,20.1,1420.64,2,1,Bank Transfer,0
+C10371,Male,45.0,Jaipur,Standard,29-01-21,25744.0,30.0,1103.75,2,2,Credit Card,1
+C10010,Female,32.0,Udaipur,Basic,15-04-21,53385.0,18.6,2173.04,0,0,Upi,0
+C10147,Female,34.0,Udaipur,Basic,12-08-24,70458.0,15.9,891.38,0,3,Debit Card,0
+C10541,Male,35.0,Ahmedabad,Basic,11-01-24,49004.0,23.4,2272.3,0,3,Credit Card,0
+C10974,Female,39.0,Jodhpur,Basic,30-01-25,39537.0,20.3,3434.77,5,0,Upi,1
+C10716,Male,28.0,Delhi,Basic,01-02-23,71210.0,17.9,4399.93,2,0,Upi,0
+C10862,Female,42.0,Pune,Premium,21-08-22,27854.0,21.2,2679.52,2,3,Credit Card,0
+C10377,Female,30.0,Pune,Premium,24-09-24,24050.0,21.7,1129.99,1,2,Upi,0
+C10209,Male,38.0,Udaipur,Basic,04-05-24,52666.0,8.3,1734.26,1,1,Upi,0
+C10783,Female,39.0,Jodhpur,Premium,06-02-25,29195.0,19.5,1817.46,2,1,Credit Card,0
+C10845,Female,51.0,Pune,Premium,08-12-23,100933.0,12.3,2544.39,3,0,Upi,0
+C11179,Female,37.0,Jaipur,Premium,12-06-25,37953.0,34.7,3398.4,4,2,Upi,0
+C11164,Female,30.0,Pune,Premium,17-06-25,60747.0,6.0,3683.67,4,1,Credit Card,0
+C10298,Male,33.0,Jaipur,Basic,06-11-22,30605.0,10.1,2038.54,4,0,Upi,0
+C10812,Female,30.0,Udaipur,Premium,26-02-25,27761.0,17.5,2646.23,5,2,Upi,0
+C10350,Male,21.0,Mumbai,Basic,06-10-25,-10000.0,8.3,1193.52,2,2,Upi,1
+C10615,Female,42.0,Ahmedabad,Premium,25-07-21,47717.0,10.0,714.77,5,1,Credit Card,0
+C10390,Male,33.0,Mumbai,Premium,18-01-21,42717.0,2.5,1957.71,1,1,Upi,0
+C10432,Female,32.0,Udaipur,Premium,21-08-23,42431.0,31.8,1887.15,1,0,Credit Card,0
+C10135,Male,27.0,Pune,Basic,09-02-22,19421.0,17.6,6447.68,1,1,Upi,0
+C10208,Female,32.0,Delhi,Standard,19-07-24,107172.0,11.7,4524.42,4,2,Upi,1
+C10666,Female,48.0,Jaipur,Premium,27-08-24,29186.0,23.4,8417.57,3,1,Upi,0
+C11094,Male,50.0,Udaipur,Basic,15-03-22,28672.0,27.1,1723.69,1,0,Credit Card,0
+C11007,Female,43.0,Jodhpur,Premium,02-02-23,29638.0,23.4,840.34,1,1,Bank Transfer,1
+C11147,Male,40.0,Udaipur,Premium,27-08-21,20470.0,10.0,1917.1,2,0,Credit Card,0
+C10289,Male,31.0,Jaipur,Basic,03-02-23,31406.0,19.8,6975.78,0,0,Upi,0
+C10158,Male,53.0,Udaipur,Basic,29-09-22,21604.0,2.4,4151.97,4,2,Credit Card,1
+C10140,Male,35.0,Udaipur,Premium,26-10-22,39075.0,18.8,5930.82,2,1,Upi,0
+C11031,Male,48.0,Udaipur,Basic,19-02-24,32129.0,7.4,3472.73,2,1,Bank Transfer,0
+C10296,Female,40.0,Ahmedabad,Premium,19-06-23,24693.0,1.1,5667.89,2,0,Credit Card,0
+C10851,Male,41.0,Jodhpur,Basic,16-08-21,38018.0,6.3,3310.22,2,1,Upi,1
+C10661,Male,43.0,Delhi,Basic,04-06-21,43877.0,18.1,4629.97,1,0,Bank Transfer,0
+C11133,Male,41.0,Pune,Premium,04-04-23,46734.0,13.8,4062.51,4,1,Bank Transfer,0
+C10764,Female,44.0,Ahmedabad,Premium,26-02-21,23618.0,41.3,2242.96,0,0,Debit Card,0
+C11141,Male,42.0,Jodhpur,Basic,09-04-22,30693.0,32.4,1678.08,5,1,Debit Card,0
+C10506,Female,39.0,Jaipur,Standard,20-03-22,38960.0,2.2,3294.46,0,1,Credit Card,1
+C10358,Female,35.0,Ahmedabad,Standard,25-12-22,63667.0,20.4,3744.16,3,0,Credit Card,0
+C10731,Female,35.0,Ahmedabad,Premium,27-02-25,32004.0,4.2,3826.4,2,2,Upi,0
+C10294,Male,28.0,Udaipur,Basic,25-06-25,73284.0,12.3,1389.51,4,0,Debit Card,0
+C10453,Female,46.0,Udaipur,Premium,11-09-23,48701.0,25.7,3171.13,1,1,Upi,0
+C10210,Male,42.0,Jaipur,Premium,07-05-21,31495.0,26.3,3525.22,2,0,Debit Card,0
+C10376,Female,27.0,Mumbai,Basic,10-03-23,36537.0,21.2,1789.4,3,2,Bank Transfer,1
+C10184,Female,23.0,Ahmedabad,Premium,05-07-23,41133.0,15.1,1579.08,2,3,Credit Card,0
+C10270,Female,27.0,Delhi,Basic,01-01-21,40212.0,19.6,3157.01,1,4,Upi,0
+C10259,Female,30.0,Ahmedabad,Premium,12-10-22,37072.0,26.3,1067.03,2,2,Credit Card,0
+C10163,Male,27.0,Mumbai,Premium,16-11-24,46257.0,7.7,3941.55,3,4,Upi,1
+C10439,Female,32.0,Pune,Basic,23-02-25,56125.0,8.7,2216.6,1,0,Credit Card,0
+C10991,Male,36.0,Pune,Premium,07-02-25,62748.0,29.2,902.57,1,3,Upi,1
+C10156,Female,34.0,Udaipur,Premium,24-02-22,37806.0,63.3,1290.49,3,0,Bank Transfer,0
+C10990,Female,35.0,Udaipur,Premium,15-10-22,49350.0,47.4,529.49,1,3,Bank Transfer,0
+C10365,Male,27.0,Ahmedabad,Basic,20-05-21,37378.0,20.2,2596.26,2,0,Debit Card,0
+C10816,Female,37.0,Jaipur,Premium,22-01-25,69879.0,0.9,4141.41,2,2,Credit Card,0
+C10199,Male,35.0,Udaipur,Basic,12-11-21,33612.0,1.5,4561.31,3,2,Upi,1
+C10553,Female,35.0,Jaipur,Basic,02-03-23,97961.0,35.3,806.03,2,0,Credit Card,0
+C11006,Female,39.0,Jodhpur,Premium,31-07-22,105118.0,25.4,1070.79,4,0,,0
+C10425,Female,33.0,Mumbai,Basic,24-12-25,65203.0,12.9,729.11,5,3,Upi,1
+C10497,Male,42.0,Delhi,Basic,03-02-25,45676.0,85.5,2097.02,1,0,Upi,0
+C10424,Male,35.0,Jaipur,Basic,19-07-24,139513.0,17.6,2771.67,3,3,Bank Transfer,0
+C10331,Female,39.0,Mumbai,Basic,04-07-23,41785.0,17.7,2828.2,2,1,Upi,0
+C10907,Male,42.0,Ahmedabad,Premium,11-10-22,39543.0,38.6,3869.48,3,0,Upi,0
+C10560,Female,31.0,Jodhpur,Standard,25-07-21,55720.0,46.3,1175.23,3,0,Debit Card,0
+C10344,Female,33.0,Jaipur,Premium,11-07-23,44950.0,13.5,2367.02,2,1,Upi,0
+C10244,Male,35.0,Udaipur,Premium,31-01-24,28968.0,13.7,3700.29,2,2,Credit Card,1
+C10465,Male,35.0,Delhi,Standard,18-08-25,43618.0,,,3,2,Bank Transfer,0
+C11180,Male,19.0,Pune,Basic,04-02-23,51567.0,22.4,1901.26,3,0,Debit Card,0
+C11112,Female,53.0,Mumbai,Basic,15-12-25,48909.0,17.4,2737.82,3,0,Upi,0
+C10461,Female,44.0,Mumbai,Basic,13-04-22,,7.9,1739.14,3,2,Debit Card,1
+C10721,Male,32.0,Jaipur,Basic,08-02-23,48814.0,23.2,4566.66,3,4,Upi,1
+C11018,Female,25.0,Mumbai,Basic,03-11-22,53300.0,8.1,4564.45,2,4,Upi,0
+C10874,Female,28.0,Udaipur,Basic,15-04-23,41125.0,3.8,1098.42,2,0,Debit Card,0
+C10591,Male,31.0,Mumbai,Premium,18-09-22,30433.0,20.8,3121.96,3,0,Credit Card,0
+C10549,Female,31.0,Jaipur,Basic,07-02-24,42050.0,15.1,3180.96,0,2,Upi,0
+C10538,Male,29.0,Pune,Basic,24-09-21,37761.0,24.7,3014.15,2,0,Upi,0
+C10096,Female,48.0,Udaipur,Premium,05-10-23,,33.1,609.08,1,3,Debit Card,0
+C10486,Male,35.0,Mumbai,Premium,22-01-24,106369.0,56.5,4725.72,2,1,Upi,0
+C10922,Female,33.0,Jaipur,Premium,10-12-23,30662.0,11.5,2131.27,3,1,Debit Card,0
+C10178,Female,29.0,Delhi,Premium,30-05-22,67356.0,28.1,,1,0,Bank Transfer,0
+C10031,Male,35.0,Pune,Premium,29-04-25,31054.0,11.2,3784.33,2,2,Debit Card,0
+C10778,Male,34.0,Udaipur,Premium,04-11-24,49780.0,13.7,1706.03,2,0,Bank Transfer,0
+C10910,Female,31.0,Mumbai,Premium,08-04-22,34788.0,0.6,4959.15,2,0,Credit Card,1
+C10361,Female,55.0,Mumbai,Standard,16-06-25,22811.0,18.6,3910.14,6,1,Upi,0
+C10523,Male,29.0,Mumbai,Basic,31-01-23,51978.0,13.8,2013.46,5,2,Upi,0
+C10869,Male,35.0,Ahmedabad,Premium,01-12-24,78207.0,28.9,2426.95,1,0,Debit Card,0
+C10728,Female,30.0,Jodhpur,Premium,04-03-24,39786.0,20.0,2434.2,4,3,Upi,0
+C10803,Male,38.0,Udaipur,Standard,18-08-25,47806.0,24.4,3655.0,2,0,Bank Transfer,0
+C10644,Male,30.0,Udaipur,Premium,03-04-22,55555.0,35.0,1624.53,4,0,Upi,0
+C10813,Male,59.0,Udaipur,Premium,05-10-24,58918.0,38.8,6233.55,5,0,Debit Card,0
+C10088,Female,22.0,Udaipur,Basic,14-09-24,60831.0,31.3,1542.52,2,1,Bank Transfer,0
+C10636,Female,36.0,Udaipur,Premium,13-08-23,76114.0,27.5,4268.37,0,3,Credit Card,0
+C10679,Male,49.0,Udaipur,Premium,28-01-21,25210.0,55.6,1874.13,4,0,Upi,0
+C10380,Female,35.0,Mumbai,Standard,16-10-21,45804.0,19.9,5764.81,2,0,Credit Card,0
+C10755,Male,51.0,Udaipur,Basic,02-08-23,50458.0,16.6,1282.69,4,1,Upi,0
+C10430,Male,19.0,Udaipur,Basic,16-03-25,37640.0,27.4,1384.04,4,0,Upi,1
+C11149,Male,25.0,Jodhpur,Basic,17-07-21,69142.0,19.2,1776.81,2,3,Upi,0
+C10602,Female,32.0,Delhi,Basic,01-11-21,38218.0,5.5,1182.28,3,2,Upi,0
+C10312,Female,35.0,Jaipur,Basic,22-12-23,101796.0,38.0,983.12,2,3,Credit Card,0
+C10059,Male,32.0,Udaipur,Basic,01-08-22,31692.0,13.5,1995.25,5,1,Bank Transfer,0
+C10328,Male,46.0,Delhi,Basic,18-08-23,19983.0,57.3,2515.77,2,0,Credit Card,0
+C10739,Female,42.0,Mumbai,Standard,17-03-24,28556.0,27.4,1709.59,3,0,,1
+C10693,Male,51.0,Ahmedabad,Premium,08-02-22,57230.0,45.3,2150.69,4,1,Upi,0
+C10321,Female,23.0,Pune,Standard,01-10-22,36842.0,19.2,3611.57,2,0,Credit Card,0
+C10986,Female,38.0,Pune,Basic,12-04-22,56895.0,26.5,5358.45,1,2,Debit Card,0
+C10864,Male,44.0,Delhi,Premium,18-10-22,48176.0,19.2,1458.47,0,1,Upi,1
+C10890,Female,26.0,Udaipur,Premium,22-08-24,13572.0,33.6,7081.51,9,4,Credit Card,1
+C10303,Female,34.0,Jaipur,Standard,05-07-23,25353.0,26.3,2103.38,3,0,Credit Card,0
+C10494,Female,33.0,Udaipur,Basic,15-02-24,57216.0,17.7,1834.42,2,1,Bank Transfer,0
+C10692,Male,41.0,Udaipur,Standard,28-11-22,,47.4,,1,1,Credit Card,0
+C10464,Male,33.0,Jaipur,Premium,24-05-22,36326.0,64.6,4512.77,1,1,Upi,0
+C10083,Male,50.0,Mumbai,Basic,04-05-25,43962.0,,,7,2,Credit Card,0
+C10129,Female,49.0,Udaipur,Standard,26-07-23,35731.0,23.0,1889.9,4,0,,1
+C10654,Female,31.0,Udaipur,Premium,28-05-23,41056.0,26.5,1859.41,1,1,Credit Card,0
+C10881,Female,31.0,Delhi,Standard,25-06-25,43408.0,18.5,3908.91,2,1,Credit Card,0
+C10694,Male,32.0,Pune,Basic,16-10-23,57244.0,12.8,3220.33,1,1,Credit Card,0
+C10774,Female,30.0,Jodhpur,Premium,25-12-25,44784.0,14.5,3127.33,2,1,Upi,0
+C10260,Female,35.0,Ahmedabad,Premium,28-07-21,54182.0,25.4,1728.85,3,1,Debit Card,0
+C10561,Female,43.0,Mumbai,Basic,24-06-24,13696.0,41.4,3335.71,4,2,Upi,0
+C10873,Female,33.0,Delhi,Premium,06-05-22,42419.0,16.1,3128.32,1,0,Debit Card,0
+C10932,Male,44.0,Ahmedabad,Premium,19-03-23,50026.0,4.1,1539.28,3,1,Upi,0
+C11026,Male,35.0,Jodhpur,Standard,08-01-24,31583.0,9.9,1775.23,3,2,Credit Card,0
+C10138,Female,33.0,Jaipur,Basic,21-09-25,29335.0,11.3,4382.84,0,2,Upi,0
+C11153,Male,34.0,Pune,Basic,28-10-22,58282.0,40.8,2695.15,3,3,Upi,0
+C10141,Male,35.0,Jodhpur,Basic,11-05-21,54366.0,11.0,2839.64,1,0,Bank Transfer,0
+C11063,Female,20.0,Ahmedabad,Premium,31-08-21,47625.0,36.4,2374.43,2,1,Bank Transfer,0
+C10423,Female,37.0,Delhi,Basic,13-11-24,80882.0,29.2,1095.17,4,1,Bank Transfer,1
+C10409,Male,38.0,Jodhpur,Basic,08-05-22,97970.0,24.8,3462.1,4,2,Debit Card,0
+C10139,Male,25.0,Mumbai,Basic,11-02-23,41520.0,16.5,1464.17,2,0,Upi,0
+C10394,Female,46.0,Jaipur,Basic,28-10-23,41116.0,34.8,2712.82,1,1,Upi,1
+C10947,Male,42.0,Udaipur,Standard,10-12-21,71163.0,33.2,2676.53,1,3,Upi,0
+C10224,Male,33.0,Udaipur,Basic,27-03-21,86105.0,29.4,,5,2,Credit Card,0
+C10352,Female,27.0,Pune,Premium,22-10-22,113878.0,24.4,3692.74,2,0,Bank Transfer,0
+C10274,Male,23.0,Mumbai,Standard,13-09-23,32542.0,11.3,2692.53,2,2,Bank Transfer,0
+C10593,Female,20.0,Mumbai,Premium,19-12-25,80285.0,3.4,1396.18,3,2,Credit Card,1
+C10422,Male,38.0,Udaipur,Basic,29-08-22,93489.0,12.1,3219.51,2,1,Credit Card,0
+C10605,Male,34.0,Udaipur,Premium,04-02-22,48538.0,37.5,1827.84,4,2,Bank Transfer,1
+C10398,Female,22.0,Jaipur,Standard,24-04-21,65548.0,0.3,3316.14,3,1,Credit Card,0
+C10735,Female,42.0,Ahmedabad,Premium,03-09-24,43047.0,34.8,1141.47,3,0,Credit Card,1
+C10650,Female,35.0,Ahmedabad,Basic,19-11-21,48789.0,31.8,3374.61,1,2,Credit Card,0
+C10704,Male,24.0,Jodhpur,Basic,27-02-22,32077.0,23.2,985.08,1,3,Upi,0
+C11097,Male,43.0,Delhi,Standard,29-09-25,17468.0,7.3,4289.61,1,0,Upi,0
+C10519,Male,36.0,Mumbai,Basic,not_available,62267.0,60.6,1134.72,4,1,Debit Card,1
+C10970,Female,50.0,Udaipur,Standard,02-04-23,40391.0,13.2,1673.13,2,2,Upi,1
+C10923,Male,34.0,Mumbai,Basic,27-03-23,46500.0,31.2,2785.29,0,0,Credit Card,0
+C10718,Male,42.0,Delhi,Premium,21-12-22,30245.0,48.1,1905.03,2,0,Credit Card,0
+C11041,Female,31.0,Ahmedabad,Basic,04-06-24,49111.0,19.1,1661.29,3,2,Debit Card,1
+C10793,Female,24.0,Delhi,Standard,02-02-25,29770.0,25.4,1913.99,2,2,Upi,0
+C10670,Female,39.0,Mumbai,Basic,not_available,77567.0,,761.41,3,3,Credit Card,0
+C10893,Female,63.0,Udaipur,Basic,19-04-22,36813.0,16.4,1832.5,2,3,Bank Transfer,0
+C11108,Male,23.0,Pune,Basic,27-01-25,30096.0,13.6,1912.99,4,0,Debit Card,0
+C10039,Male,25.0,Jaipur,Premium,08-11-21,45751.0,14.7,2754.59,2,1,Debit Card,0
+C10030,Male,41.0,Jodhpur,Basic,17-11-22,33613.0,4.1,2194.82,4,1,Upi,0
+C10242,Female,25.0,Jaipur,Basic,20-06-23,49600.0,20.1,1387.4,5,3,Bank Transfer,0
+C11040,Female,26.0,Mumbai,Standard,25-09-22,30160.0,44.9,2610.47,1,1,Credit Card,0
+C10136,Female,24.0,Ahmedabad,Basic,18-07-24,64347.0,11.2,2670.59,7,0,Bank Transfer,1
+C10310,Female,33.0,Udaipur,Premium,13-08-25,16207.0,7.8,1160.04,1,0,Upi,0
+C11029,Male,35.0,Jaipur,Standard,07-04-24,35253.0,2.5,2553.48,1,0,Upi,0
+C10451,Female,43.0,Ahmedabad,Standard,11-04-21,49156.0,17.4,1521.92,3,0,Credit Card,0
+C11089,Male,59.0,Pune,Standard,10-12-21,20442.0,40.0,2039.99,2,1,Debit Card,0
+C10003,Female,34.0,Mumbai,Premium,08-12-22,74483.0,16.3,1272.64,2,1,Bank Transfer,0
+C11022,Male,37.0,Pune,Premium,21-10-23,37016.0,32.8,5028.69,3,2,Credit Card,0
+C10843,Male,44.0,Udaipur,Standard,13-04-21,64083.0,9.0,1157.51,1,0,Debit Card,0
+C11065,Male,39.0,Jaipur,Premium,13-02-23,44579.0,51.7,3322.15,4,0,Debit Card,0
+C10807,Male,38.0,Udaipur,Basic,21-03-22,47141.0,,3833.51,1,0,Upi,0
+C11119,Male,71.0,Delhi,Basic,21-02-21,50880.0,41.6,1597.1,3,3,Bank Transfer,0
+C10785,Female,27.0,Ahmedabad,Premium,30-03-21,131265.0,7.5,1093.42,0,0,Upi,0
+C11177,Male,40.0,Pune,Basic,09-12-22,89435.0,17.7,2677.17,2,2,Debit Card,0
+C10314,Male,50.0,Delhi,Standard,06-07-21,100759.0,8.4,7166.72,1,2,,0
+C11080,Male,47.0,Mumbai,Basic,22-04-22,60472.0,11.6,2763.67,2,0,Upi,1
+C10319,Female,31.0,Jaipur,Premium,20-08-24,98789.0,9.5,5024.32,2,2,Upi,0
+C10411,Female,33.0,Jodhpur,Premium,09-04-25,49590.0,5.1,4810.26,5,3,Debit Card,1
+C10996,Male,26.0,Udaipur,Basic,02-10-22,59261.0,12.2,3336.93,2,0,,0
+C10005,Male,33.0,Jodhpur,Basic,24-11-21,53346.0,15.4,2203.41,1,0,Credit Card,0
+C10100,Male,31.0,Jodhpur,Premium,10-06-21,51373.0,38.5,1873.82,0,0,Upi,0
+C10673,Male,25.0,Mumbai,Basic,17-12-21,33773.0,31.2,1207.25,4,1,Credit Card,0
+C10536,Male,28.0,Ahmedabad,Premium,23-08-25,60217.0,41.2,2275.58,8,1,Upi,0
+C10770,Male,37.0,Mumbai,Premium,30-01-22,71705.0,7.7,2205.13,3,1,Credit Card,0
+C10858,Male,29.0,Ahmedabad,Basic,21-03-22,71718.0,7.2,637.6,2,1,Upi,0
+C10887,Male,35.0,Ahmedabad,Basic,06-04-21,60315.0,,4528.44,4,0,Upi,1
+C10926,Female,28.0,Jaipur,Premium,01-08-22,70898.0,12.1,1485.58,4,1,Upi,0
+C10724,Male,36.0,Jaipur,Basic,07-07-25,54778.0,27.5,3752.48,0,1,Upi,1
+C10227,Male,33.0,Udaipur,Premium,03-12-25,28740.0,12.9,5946.5,4,2,Upi,0
+C11075,Female,44.0,Udaipur,Standard,14-02-24,62198.0,15.0,2155.49,5,1,Bank Transfer,1
+C10554,Female,43.0,Udaipur,Premium,01-02-21,60413.0,22.9,2918.02,3,0,Bank Transfer,1
+C10765,Male,47.0,Jodhpur,Premium,04-12-23,40022.0,15.3,,1,1,Credit Card,0
+C11122,Male,24.0,Jaipur,Basic,25-03-23,40739.0,10.9,2881.39,6,0,Credit Card,0
+C10066,Male,28.0,Udaipur,Standard,30-05-24,44745.0,41.5,1747.38,0,2,Upi,0
+C10067,Female,23.0,Jaipur,Standard,08-09-22,47625.0,25.0,1097.22,1,2,Credit Card,0
+C10355,Female,26.0,Udaipur,Premium,29-09-23,40458.0,20.9,6296.93,2,0,,0
+C10211,Female,22.0,Udaipur,Basic,15-12-21,61315.0,19.1,1911.26,1,1,Debit Card,0
+C10012,Male,34.0,Jodhpur,Basic,30-08-23,40665.0,5.6,2298.24,0,2,Credit Card,0
+C10535,Male,22.0,Ahmedabad,Basic,05-05-23,27552.0,17.3,3372.39,0,3,Upi,1
+C10682,Female,47.0,Jaipur,Standard,12-09-22,33152.0,40.6,3617.28,2,1,Debit Card,0
+C10299,Male,37.0,Jaipur,Standard,06-10-23,42212.0,33.2,5867.97,6,0,Bank Transfer,0
+C10462,Female,31.0,Mumbai,Premium,06-10-25,60209.0,8.8,5074.93,4,0,Credit Card,0
+C10820,Female,30.0,Mumbai,Premium,07-02-23,17853.0,8.2,2674.32,2,3,Upi,1
+C11107,Male,33.0,Jaipur,Basic,17-03-25,20581.0,13.8,,3,3,Debit Card,0
+C10585,Male,19.0,Ahmedabad,Basic,21-10-24,66361.0,38.3,3208.12,2,4,Credit Card,0
+C11027,Female,33.0,Jodhpur,Basic,25-06-23,60811.0,22.2,3290.26,3,2,Debit Card,0
+C11170,Female,42.0,Jaipur,Basic,06-12-23,79386.0,18.7,3085.58,1,1,Bank Transfer,0
+C10543,Female,29.0,Mumbai,Premium,26-04-25,34923.0,7.2,-500.0,3,1,Credit Card,1
+C10567,Male,34.0,Pune,Premium,09-12-23,63472.0,31.1,2156.63,1,0,Upi,1
+C11132,Female,39.0,Jaipur,Basic,16-11-22,51980.0,18.1,4492.04,1,3,Credit Card,0
+C11152,Male,27.0,Udaipur,Standard,30-01-21,28567.0,35.5,1434.6,1,1,Credit Card,0
+C10599,Female,19.0,Jaipur,Premium,24-07-21,31951.0,6.1,2885.38,8,3,Credit Card,1
+C10832,Male,35.0,Ahmedabad,Basic,22-04-23,64980.0,16.2,1670.64,2,0,Upi,0
+C10273,Male,37.0,Udaipur,Premium,22-08-25,44891.0,10.8,4172.79,2,0,Bank Transfer,0
+C10888,Male,29.0,Udaipur,Premium,05-11-22,62349.0,50.3,2221.93,0,3,Credit Card,0
+C10362,Female,36.0,Udaipur,Premium,17-05-25,39508.0,17.6,4802.8,4,2,Credit Card,0
+C10237,Male,35.0,Jaipur,Standard,12-11-25,36633.0,7.1,831.35,1,1,Upi,0
+C10532,Female,35.0,Udaipur,Premium,13-09-22,38055.0,6.7,1910.48,2,1,Credit Card,0
+C10002,Female,45.0,Udaipur,Standard,09-01-25,37308.0,14.1,5289.27,3,2,Upi,0
+C10006,Male,35.0,Pune,Standard,03-09-25,36883.0,68.8,1878.92,6,0,Credit Card,0
+C10901,Male,24.0,Udaipur,Basic,11-12-22,71409.0,26.8,740.13,2,0,Debit Card,0
+C10311,Male,34.0,Pune,Basic,06-10-24,29688.0,16.0,4285.69,3,2,Upi,1
+C11060,Male,54.0,Pune,Basic,26-10-23,20848.0,19.2,5243.13,2,0,Credit Card,1
+C10912,Female,26.0,Delhi,Premium,08-03-25,58357.0,9.7,840.34,2,1,Credit Card,0
+C10522,Female,45.0,Ahmedabad,Standard,20-11-24,51146.0,19.0,1768.35,0,0,Debit Card,0
+C10643,Male,24.0,Udaipur,Premium,01-02-22,96441.0,17.0,3127.34,2,2,Upi,1
+C10215,Female,26.0,Jaipur,Premium,29-12-22,39348.0,6.6,3304.47,3,1,Credit Card,0
+C10027,Male,35.0,Jaipur,Premium,05-05-24,46217.0,51.1,2875.23,1,2,Upi,0
+C11190,Female,22.0,Pune,Premium,06-03-22,34421.0,26.9,1777.41,5,0,Debit Card,0
+C10581,Female,29.0,Jodhpur,Premium,26-11-25,65562.0,12.3,1991.99,5,1,Debit Card,0
+C10405,Female,32.0,Udaipur,Premium,14-04-22,32594.0,21.1,1600.3,2,0,Debit Card,0
+C11037,Male,45.0,Pune,Premium,18-04-22,38808.0,43.5,-500.0,5,2,Credit Card,0
+C10589,Female,31.0,Ahmedabad,Basic,22-10-22,27153.0,46.6,,1,3,Bank Transfer,0
+C10756,Male,18.0,Ahmedabad,Basic,15-06-23,59882.0,38.2,5405.95,2,0,Bank Transfer,0
+C11188,Male,32.0,Pune,Standard,14-03-23,48613.0,24.7,2153.56,6,0,Credit Card,0
+C10714,Male,36.0,Jaipur,Premium,02-06-21,46299.0,9.6,2311.04,2,1,Credit Card,0
+C10354,Female,37.0,Mumbai,Premium,12-04-25,54288.0,20.2,2257.84,5,0,Upi,1
+C10750,Male,30.0,Jodhpur,Premium,10-01-25,36862.0,17.7,2823.17,3,0,Credit Card,0
+C10528,Female,33.0,Delhi,Premium,29-08-21,61346.0,20.6,,2,4,Debit Card,0
+C10256,Male,34.0,Ahmedabad,Basic,15-12-23,35235.0,13.1,3546.91,3,3,Debit Card,0
+C10291,Female,45.0,Ahmedabad,Basic,18-07-23,45590.0,31.0,2331.69,3,0,Bank Transfer,1
+C10025,Female,42.0,Pune,Basic,12-10-21,47948.0,14.1,1837.29,2,1,Bank Transfer,0
+C10336,Female,27.0,Pune,Premium,07-07-21,29129.0,34.5,1618.88,4,1,Bank Transfer,0
+C10435,Male,39.0,Jaipur,Premium,06-08-24,27862.0,27.6,1946.36,7,3,Upi,0
+C10047,Female,35.0,Delhi,Premium,29-09-22,68818.0,20.9,3506.57,3,1,Bank Transfer,0
+C10106,Female,48.0,Pune,Basic,14-08-25,37913.0,11.4,3187.0,4,3,Debit Card,0
+C10850,Female,32.0,Pune,Premium,02-05-25,40720.0,13.3,4588.27,4,4,Upi,0
+C10055,Female,30.0,Ahmedabad,Basic,24-09-21,36477.0,29.3,2481.79,0,0,Debit Card,0
+C10552,Male,37.0,Udaipur,Standard,13-04-24,48366.0,26.3,1271.42,3,0,Credit Card,0
+C10213,Female,45.0,Mumbai,Premium,04-12-23,39178.0,11.0,3666.82,4,2,Credit Card,1
+C10120,Female,35.0,Jaipur,Standard,08-10-24,22554.0,45.3,4861.09,5,1,Credit Card,0
+C10908,Female,37.0,Pune,Standard,02-04-24,48596.0,7.0,6457.31,2,0,Bank Transfer,0
+C10620,Male,33.0,Mumbai,Basic,07-09-24,37605.0,41.3,3113.21,0,0,Debit Card,0
+C10787,Male,31.0,Udaipur,Premium,07-09-23,69390.0,44.1,1407.3,0,2,Debit Card,0
+C10072,Female,21.0,Jaipur,Premium,19-01-22,42311.0,,3882.89,0,2,Upi,0
+C10410,Male,49.0,Jaipur,Basic,02-02-23,27728.0,4.9,2369.02,3,0,Bank Transfer,0
+C10818,Male,38.0,Jodhpur,Basic,05-05-21,84380.0,6.2,2497.47,3,1,Bank Transfer,0
+C10920,Male,37.0,Udaipur,Standard,20-05-23,28614.0,12.3,3152.11,1,2,Bank Transfer,0
+C10533,Female,25.0,Udaipur,Premium,20-07-23,59274.0,63.9,1100.6,3,0,Upi,0
+C10467,Female,45.0,Delhi,Basic,05-11-21,61392.0,50.3,3516.0,6,2,Credit Card,0
+C11084,Female,55.0,Ahmedabad,Basic,13-11-21,64410.0,22.0,4797.62,1,0,Credit Card,0
+C11039,Female,28.0,Mumbai,Basic,04-10-23,,28.8,1636.71,1,0,Credit Card,0
+C10584,Male,38.0,Pune,Premium,04-08-23,24639.0,28.6,3141.47,3,1,Bank Transfer,0
+C10594,Female,28.0,Mumbai,Basic,20-08-21,48228.0,25.7,3003.59,1,1,Credit Card,0
+C10477,Male,35.0,Jaipur,Basic,26-06-23,-10000.0,3.7,2321.14,0,0,Credit Card,0
+C10598,Male,35.0,Mumbai,Premium,05-08-24,59878.0,36.1,1036.73,4,1,Credit Card,0
+C10325,Female,29.0,Ahmedabad,Basic,29-03-23,30700.0,7.7,2292.18,2,1,Debit Card,0
+C10542,Female,26.0,Udaipur,Basic,15-07-22,47046.0,9.4,2565.16,1,0,Upi,0
+C10984,Female,42.0,Udaipur,Standard,11-09-24,24365.0,8.8,1250.18,3,2,Upi,0
+C10316,Female,34.0,Udaipur,Premium,04-07-23,48888.0,9.9,2448.57,1,1,Upi,1
+C10886,Male,26.0,Ahmedabad,Basic,10-10-25,27226.0,81.0,902.85,3,0,Credit Card,0
+C10885,Male,39.0,Udaipur,Basic,21-06-21,24464.0,31.9,2094.76,1,1,Upi,0
+C10558,Male,36.0,Ahmedabad,Premium,16-04-21,,8.8,2169.45,1,2,Upi,1
+C10723,Male,31.0,Ahmedabad,Basic,29-12-21,31328.0,27.0,2502.84,2,2,Credit Card,0
+C11055,Female,52.0,Udaipur,Standard,23-01-24,70671.0,10.1,2814.12,4,1,Credit Card,0
+C10479,Female,41.0,Udaipur,Premium,22-11-23,79906.0,25.4,3438.61,2,0,Credit Card,0
+C10578,Female,33.0,Udaipur,Basic,29-01-21,27000.0,10.0,3132.18,3,1,Debit Card,0
+C10060,Female,37.0,Pune,Basic,31-07-21,,20.7,1388.97,1,2,Debit Card,0
+C10433,Female,35.0,Jodhpur,Basic,14-09-23,58047.0,12.0,1182.18,2,1,Upi,0
+C10762,Female,41.0,Udaipur,Premium,07-03-21,34553.0,6.9,4811.11,2,1,Upi,0
+C10092,Male,51.0,Pune,Premium,24-04-21,23621.0,27.7,2365.17,3,0,Upi,1
+C10914,Male,27.0,Pune,Basic,20-03-24,72866.0,44.2,1801.43,2,1,Credit Card,0
+C10442,Female,41.0,Pune,Basic,01-06-23,69977.0,19.7,932.36,2,3,Bank Transfer,1
+C10351,Male,22.0,Mumbai,Basic,29-07-23,147056.0,29.9,2165.87,3,0,Credit Card,0
+C10994,Female,40.0,Pune,Premium,26-09-25,51297.0,13.6,2719.54,2,1,Debit Card,0
+C10280,Male,35.0,Udaipur,Premium,21-09-22,48776.0,2.9,1395.83,4,4,Upi,0
+C10964,Female,31.0,Udaipur,Standard,18-10-21,32417.0,17.2,2692.15,4,1,Credit Card,0
+C10447,Female,31.0,Udaipur,Premium,11-05-25,27460.0,9.2,2951.87,3,1,Bank Transfer,1
+C10359,Male,23.0,Jaipur,Basic,31-03-23,80979.0,17.4,3263.6,5,0,Debit Card,1
+C11105,Female,33.0,Jodhpur,Premium,14-10-23,39949.0,44.4,1007.33,3,1,Credit Card,0
+C11004,Male,36.0,Jaipur,Standard,22-01-21,62844.0,10.6,4328.83,2,0,Credit Card,0
+C11100,Female,49.0,Udaipur,Premium,23-05-21,46646.0,26.5,2424.23,4,1,,0
+C10708,Female,35.0,Mumbai,Standard,12-05-25,22193.0,33.2,3812.27,3,3,Upi,0
+C11069,Female,35.0,Jaipur,Premium,26-11-22,27755.0,33.1,3292.94,3,1,Credit Card,0
+C10182,Female,34.0,Udaipur,Premium,11-05-23,69715.0,41.6,3254.13,2,2,Upi,0
+C10678,Male,44.0,Jaipur,Premium,17-03-24,50902.0,9.9,430.45,0,4,Debit Card,0
+C10527,Female,34.0,Jodhpur,Basic,25-11-24,48401.0,25.7,3172.15,5,2,Upi,0
+C10110,Male,43.0,Udaipur,Basic,30-11-23,31988.0,41.0,2186.66,4,0,Credit Card,0
+C10370,Male,49.0,Ahmedabad,Basic,22-03-22,,52.7,4037.52,3,1,Bank Transfer,0
+C10458,Female,33.0,Pune,Basic,17-10-24,49390.0,39.8,1657.44,2,0,Upi,0
+C10239,Male,19.0,Jaipur,Premium,26-07-23,52796.0,,3310.64,2,1,Credit Card,0
+C11106,Female,34.0,Ahmedabad,Premium,13-04-22,56002.0,51.4,3143.22,0,0,Upi,0
+C10665,Male,52.0,Jodhpur,Basic,01-05-24,50656.0,,1900.11,3,0,Debit Card,0
+C10626,Male,35.0,Jaipur,Basic,27-12-22,27728.0,22.7,4212.49,5,0,Credit Card,0
+C10204,Male,29.0,Pune,Basic,23-11-23,61940.0,17.6,4337.03,2,0,Credit Card,0
+C10978,Female,32.0,Udaipur,Basic,21-03-22,40457.0,2.8,2106.83,5,3,Upi,1
+C10857,Female,43.0,Delhi,Basic,03-03-25,64329.0,5.0,2618.68,1,2,Upi,1
+C10261,Female,38.0,Jodhpur,Standard,23-04-24,34315.0,19.3,6087.44,2,0,Upi,0
+C10526,Male,24.0,Jodhpur,Basic,22-12-21,30211.0,41.5,6310.41,1,2,Credit Card,0
+C10921,Female,38.0,Mumbai,Standard,27-12-23,17477.0,49.1,3023.48,1,1,Credit Card,0
+C10339,Female,31.0,Delhi,Standard,09-05-21,34849.0,20.6,4838.47,2,0,Credit Card,0
+C11099,Male,39.0,Mumbai,Premium,11-11-23,67926.0,16.1,3305.43,1,0,Credit Card,0
+C10583,Female,46.0,Mumbai,Standard,09-06-22,46674.0,11.6,1861.85,1,4,Upi,0
+C10513,Male,37.0,Jaipur,Basic,19-02-25,27583.0,62.3,,3,0,Bank Transfer,0
+C10183,Female,29.0,Jaipur,Standard,13-08-24,47451.0,16.1,1381.77,2,2,Credit Card,1
+C10137,Male,23.0,Udaipur,Standard,27-04-25,,44.4,2566.57,4,1,Debit Card,0
+C11193,Male,35.0,Delhi,Basic,29-07-23,111458.0,,2811.34,2,1,Credit Card,0
+C10746,Male,54.0,Udaipur,Premium,25-07-22,82104.0,12.3,5267.0,1,0,Credit Card,0
+C10668,Male,32.0,Jodhpur,Premium,17-06-25,46312.0,51.5,3452.35,6,0,Bank Transfer,0
+C10080,Female,20.0,Jodhpur,Standard,03-01-24,40542.0,41.7,4838.52,2,3,Upi,0
+C10628,Male,43.0,Jaipur,Premium,18-02-25,48852.0,56.5,791.67,4,1,Credit Card,0
+C10842,Female,39.0,Udaipur,Premium,01-02-25,19617.0,12.5,909.06,2,0,Upi,1
+C10806,Male,28.0,Mumbai,Premium,22-06-23,47324.0,30.0,1488.0,7,2,Bank Transfer,1
+C10029,Male,40.0,Mumbai,Premium,26-02-23,70813.0,29.0,920.12,0,1,,0
+C10493,Female,34.0,Delhi,Premium,25-11-23,71413.0,11.7,3724.41,2,0,Credit Card,0
+C10471,Female,46.0,Pune,Basic,20-04-21,33839.0,15.0,1250.17,0,1,Credit Card,0
+C10966,Male,35.0,Jodhpur,Premium,27-06-25,74634.0,9.2,856.39,2,1,Credit Card,0
+C10165,Male,32.0,Udaipur,Basic,01-07-22,53331.0,6.7,1618.26,2,2,Upi,1
+C10248,Female,31.0,Delhi,Basic,15-11-23,33605.0,31.8,3428.77,2,3,Credit Card,0
+C10307,Female,26.0,Jodhpur,Basic,02-03-23,73249.0,15.9,1535.27,3,1,Upi,0
+C10481,Male,35.0,Pune,Basic,22-03-23,39468.0,17.0,1926.79,1,3,Credit Card,0
+C10809,Female,48.0,Jaipur,Basic,28-06-24,61286.0,41.5,985.67,2,0,Upi,0
+C10614,Female,25.0,Udaipur,Standard,18-02-21,39535.0,11.0,1253.44,1,1,Upi,0
+C10346,Male,37.0,Udaipur,Premium,04-06-24,28149.0,8.0,1001.49,5,1,Bank Transfer,1
+C10334,Male,39.0,Mumbai,Standard,15-11-21,59073.0,15.3,2760.62,6,1,Upi,0
+C10285,Female,35.0,Mumbai,Premium,21-09-25,38416.0,20.2,1434.73,3,1,Bank Transfer,1
+C11013,Female,53.0,Udaipur,Basic,01-04-25,49313.0,45.0,,4,2,Upi,0
+C10097,Female,35.0,Ahmedabad,Basic,07-03-23,24856.0,12.7,1411.55,4,0,Credit Card,0
+C10875,Female,35.0,Udaipur,Standard,10-08-23,34468.0,50.6,2053.76,1,0,Debit Card,0
+C11068,Male,28.0,Ahmedabad,Standard,21-03-21,62717.0,17.3,2138.09,0,1,Upi,0
+C10973,Female,20.0,Udaipur,Basic,27-01-21,67890.0,33.4,2612.95,3,0,Upi,0
+C10634,Female,25.0,Jaipur,Basic,04-08-21,40206.0,6.0,3123.66,3,0,Debit Card,0
+C11009,Female,37.0,Udaipur,Premium,11-11-23,83685.0,7.0,4304.13,0,2,Credit Card,0
+C11197,Female,42.0,Udaipur,Basic,07-01-22,38491.0,6.4,2100.81,1,2,Credit Card,1
+C11034,Male,19.0,Jaipur,Basic,19-07-24,65230.0,62.7,2261.19,2,1,Credit Card,0
+C10802,Male,39.0,Jodhpur,Basic,05-09-23,23681.0,8.6,3856.23,1,2,Credit Card,0
+C10727,Male,48.0,Udaipur,Premium,24-08-22,58774.0,16.8,2117.61,1,2,Credit Card,0
+C10065,Female,42.0,Mumbai,Premium,03-06-22,47897.0,29.7,4051.7,3,1,Debit Card,0
+C10671,Female,29.0,Jaipur,Basic,10-04-22,73899.0,,2500.03,2,1,Credit Card,0
+C10788,Female,32.0,Mumbai,Basic,07-04-22,55322.0,31.9,1837.33,2,1,Upi,1
+C10963,Female,33.0,Pune,Basic,27-07-23,49883.0,10.5,881.2,1,0,Upi,1
+C11116,Male,38.0,Delhi,Premium,21-04-23,58197.0,23.5,3034.44,2,1,Debit Card,0
+C11131,Male,43.0,Udaipur,Standard,30-03-21,39740.0,15.6,2260.99,4,3,Bank Transfer,0
+C10302,Female,32.0,Udaipur,Basic,08-10-21,60188.0,14.1,1597.9,0,0,Upi,0
+C10993,Male,35.0,Udaipur,Basic,19-02-23,25761.0,35.7,3797.42,3,1,Credit Card,0
+C10388,Male,37.0,Udaipur,Basic,25-11-22,77343.0,18.6,2737.48,3,2,Credit Card,0
+C10235,Male,25.0,Jodhpur,Standard,28-10-23,45929.0,20.5,4135.41,2,1,Credit Card,0
+C10861,Male,30.0,Mumbai,Premium,08-06-25,52231.0,68.4,5846.88,4,1,,0
+C10752,Male,43.0,Udaipur,Basic,22-02-23,117784.0,26.4,2392.2,2,4,Credit Card,0
+C10305,Male,41.0,Pune,Premium,23-01-24,35562.0,12.3,3313.09,1,0,Credit Card,0
+C10899,Male,40.0,Mumbai,Basic,13-09-24,29927.0,29.2,5351.22,2,1,Bank Transfer,0
+C10977,Male,25.0,Ahmedabad,Premium,22-07-23,43646.0,29.4,3915.0,4,0,Debit Card,0
+C10249,Female,28.0,Udaipur,Premium,22-12-22,53318.0,31.8,3460.95,2,1,Credit Card,0
+C10071,Female,39.0,Pune,Premium,14-10-21,55568.0,,1156.11,2,3,Upi,0
+C10094,Male,28.0,Mumbai,Standard,28-09-21,28618.0,35.6,2003.76,8,2,Credit Card,0
+C11102,Female,35.0,Udaipur,Premium,18-05-23,47113.0,3.5,2290.81,2,2,Credit Card,1
+C10033,Female,35.0,Jaipur,Basic,17-08-25,41151.0,44.0,3888.9,1,1,Upi,0
+C10814,Female,42.0,Ahmedabad,Premium,09-02-23,41126.0,16.7,3307.24,1,3,Credit Card,1
+C10448,Male,22.0,Udaipur,Premium,30-03-25,72334.0,23.3,4701.0,2,3,Credit Card,0
+C10445,Male,43.0,Jodhpur,Premium,25-12-21,60691.0,16.9,1036.41,3,2,Debit Card,0
+C10876,Male,45.0,Mumbai,Basic,09-04-25,8480.0,18.7,1779.57,2,0,Bank Transfer,0
+C10618,Male,31.0,Udaipur,Premium,30-12-24,12197.0,28.4,3518.57,0,0,Bank Transfer,0
+C10720,Female,31.0,Jaipur,Basic,13-11-22,47380.0,18.4,2407.92,4,0,Upi,0
+C10077,Male,40.0,Jodhpur,Basic,31-12-24,47957.0,5.1,3726.71,3,1,Bank Transfer,0
+C10084,Female,32.0,Pune,Basic,26-05-23,41893.0,10.9,1322.48,3,0,Credit Card,1
+C10570,Female,32.0,Ahmedabad,Basic,09-04-24,48334.0,27.8,1910.37,2,5,Debit Card,0
+C10082,Male,30.0,Udaipur,Standard,20-09-23,83227.0,13.5,1978.67,0,1,Upi,0
+C10457,Female,33.0,Jaipur,Basic,02-06-23,32858.0,14.9,4631.9,4,1,Upi,0
+C10781,Male,36.0,Mumbai,Premium,11-06-23,21871.0,33.8,,1,2,Bank Transfer,1
+C10436,Female,32.0,Udaipur,Basic,22-03-22,41763.0,8.0,,1,1,Debit Card,0
+C10621,Female,20.0,Mumbai,Standard,19-08-21,32768.0,12.5,1405.99,1,1,Credit Card,0
+C10949,Female,35.0,Ahmedabad,Basic,23-09-22,40893.0,2.8,2103.95,1,0,Upi,0
+C10404,Female,24.0,Jodhpur,Basic,06-09-22,54586.0,15.5,1790.86,3,0,Upi,0
+C11077,Female,35.0,Jaipur,Basic,25-04-22,40369.0,30.3,2332.37,1,2,Credit Card,0
+C10825,Female,23.0,Jaipur,Basic,28-12-21,28986.0,12.0,1801.62,6,1,Debit Card,0
+C10892,Male,41.0,Jaipur,Premium,05-07-24,37225.0,,1770.99,3,0,Upi,1
+C10104,Male,35.0,Mumbai,Premium,14-11-21,39359.0,11.6,4218.59,5,0,Upi,0
+C10676,Male,28.0,Mumbai,Standard,17-12-21,56221.0,11.6,2882.43,4,1,Credit Card,1
+C10999,Male,36.0,Jodhpur,Premium,19-08-23,83075.0,45.9,1113.85,3,2,Upi,1
+C10062,Female,41.0,Udaipur,Premium,13-06-22,25810.0,19.3,1881.72,0,0,Upi,0
+C10281,Male,20.0,Mumbai,Basic,30-08-23,54917.0,9.7,4092.93,2,1,Credit Card,0
+C10700,Male,29.0,Jodhpur,Premium,05-06-24,48168.0,10.9,4445.44,1,2,Credit Card,0
+C10238,Female,35.0,Jaipur,Premium,24-09-25,66174.0,9.6,2398.95,1,0,Debit Card,1
+C10223,Female,36.0,Udaipur,Standard,28-04-24,41542.0,81.4,3250.84,3,0,Bank Transfer,0
+C10145,Male,38.0,Jaipur,Basic,21-11-24,14288.0,9.0,3550.95,2,1,Credit Card,0
+C11151,Male,39.0,Mumbai,Basic,03-09-25,94901.0,19.1,4566.83,3,0,Debit Card,0
+C10373,Female,34.0,Udaipur,Premium,14-06-24,41468.0,18.9,5737.12,6,2,Upi,0
+C10118,Male,42.0,Jodhpur,Basic,23-03-24,41013.0,17.5,2911.71,0,0,Upi,0
+C11078,Female,30.0,Ahmedabad,Standard,04-08-24,113346.0,2.4,3427.95,4,2,Credit Card,0
+C10250,Male,22.0,Udaipur,Basic,24-12-24,73989.0,9.2,3343.33,4,0,Credit Card,0
+C11189,Female,29.0,Pune,Standard,25-05-22,50205.0,27.1,5816.07,6,1,Upi,0
+C10009,Male,30.0,Delhi,Premium,18-12-23,25983.0,30.2,3509.93,4,1,Bank Transfer,0
+C10449,Female,36.0,Delhi,Premium,21-11-22,31536.0,21.1,2824.23,2,0,Upi,0
+C10931,Male,36.0,Jaipur,Basic,28-04-22,41618.0,12.4,2093.26,7,0,Debit Card,0
+C10389,Female,59.0,Udaipur,Basic,07-12-22,52516.0,28.2,2364.08,5,0,Debit Card,0
+C11058,Female,19.0,Jaipur,Basic,19-07-24,37579.0,28.3,4260.6,2,2,Debit Card,0
+C10557,Male,31.0,Jodhpur,Premium,15-06-22,31231.0,19.1,3592.56,4,3,Credit Card,0
+C10460,Female,33.0,Jodhpur,Standard,27-11-23,58234.0,23.6,2145.8,4,1,,0
+C11137,Male,27.0,Mumbai,Basic,23-07-21,45329.0,29.0,2191.9,6,0,Upi,0
+C10144,Female,30.0,Udaipur,Basic,24-10-25,,17.6,2705.25,1,2,Upi,1
+C10501,Male,45.0,Ahmedabad,Basic,20-08-22,56269.0,29.7,3615.39,2,0,Upi,0
+C11140,Male,39.0,Jaipur,Premium,16-04-22,64464.0,42.0,3830.99,2,1,Bank Transfer,1
+C10539,Female,29.0,Jaipur,Basic,27-02-24,19585.0,26.1,4724.83,2,0,Debit Card,0
+C10177,Female,50.0,Mumbai,Premium,28-03-21,52117.0,,5925.63,4,1,Upi,0
+C11191,Female,47.0,Udaipur,Premium,25-09-24,47965.0,63.0,3253.85,3,0,Bank Transfer,0
+C10737,Male,39.0,Jaipur,Standard,16-09-21,20170.0,10.6,1474.47,1,1,Credit Card,0
+C10732,Male,23.0,Delhi,Basic,21-05-23,36435.0,19.9,2935.82,1,0,Credit Card,0
+C10186,Male,40.0,Delhi,Standard,28-09-24,52077.0,2.1,1248.07,3,1,Upi,0
+C10007,Female,36.0,Udaipur,Basic,24-08-22,81536.0,9.0,2922.7,2,1,Bank Transfer,0
+C10588,Male,32.0,Mumbai,Basic,20-07-24,54324.0,26.0,3092.22,4,1,Credit Card,0
+C10898,Female,38.0,Udaipur,Standard,17-06-23,39984.0,7.4,942.9,6,1,Upi,0
+C10357,Female,38.0,Jaipur,Premium,14-06-21,41460.0,28.4,1291.11,5,0,Credit Card,0
+C10329,Male,21.0,Ahmedabad,Standard,06-07-23,55899.0,41.4,1389.77,5,1,Upi,0
+C10946,Female,40.0,Udaipur,Standard,28-03-22,75288.0,4.8,3280.95,1,1,Upi,0
+C10884,Female,36.0,Delhi,Premium,17-04-22,19674.0,95.4,1594.47,3,2,Credit Card,0
+C10258,Male,18.0,Ahmedabad,Basic,29-12-21,39224.0,24.6,5311.63,2,2,Credit Card,1
+C10925,Male,34.0,Delhi,Premium,14-08-21,30621.0,3.8,2302.3,3,2,Credit Card,1
+C10950,Female,47.0,Jaipur,Premium,04-02-23,21949.0,10.2,4774.5,3,2,Upi,1
+C10848,Male,49.0,Ahmedabad,Standard,21-08-21,24030.0,12.8,2381.08,0,2,Bank Transfer,1
+C10651,Male,29.0,Mumbai,Basic,27-09-23,22848.0,30.7,3050.32,0,0,Bank Transfer,0
+C11066,Male,35.0,Pune,Basic,24-02-22,47636.0,13.5,1925.0,2,2,Upi,0
+C10525,Female,33.0,Delhi,Basic,24-12-25,12006.0,55.4,2236.22,1,1,Debit Card,0
+C10900,Female,42.0,Udaipur,Standard,20-04-21,43558.0,31.9,5555.56,1,2,Credit Card,0
+C11091,Female,31.0,Mumbai,Standard,13-07-22,51838.0,19.8,2301.4,5,1,Credit Card,0
+C10796,Male,30.0,Jaipur,Premium,08-01-24,91350.0,20.1,3237.38,2,0,Upi,0
+C11173,Female,27.0,Jaipur,Basic,07-04-24,30830.0,14.3,1030.05,1,2,Upi,0
+C10440,Male,33.0,Mumbai,Basic,27-07-24,61836.0,15.8,2915.74,4,1,Credit Card,0
+C10531,Female,49.0,Jaipur,Premium,16-04-25,126293.0,2.4,1418.91,1,2,Debit Card,0
+C11023,Male,35.0,Udaipur,Standard,01-06-21,45421.0,26.5,1546.13,2,3,Upi,1
+C10228,Female,33.0,Udaipur,Basic,28-05-22,58662.0,9.6,3084.03,0,0,,1
+C11072,Male,39.0,Jaipur,Standard,17-08-25,37669.0,48.9,3611.52,2,1,Debit Card,0
+C10212,Female,19.0,Mumbai,Basic,02-11-25,55038.0,23.3,1696.83,5,1,Credit Card,0
+C10079,Female,36.0,Udaipur,Basic,12-02-21,88290.0,22.3,1387.77,1,2,Credit Card,0
+C10148,Male,37.0,Udaipur,Basic,07-11-24,26796.0,36.6,2170.14,0,4,Bank Transfer,0
+C10624,Female,29.0,Pune,Basic,23-12-24,61357.0,17.8,5741.6,0,2,Debit Card,1
+C10622,Male,45.0,Jaipur,Standard,01-10-25,64333.0,10.4,3441.54,4,1,Upi,0
+C10133,Female,38.0,Jaipur,Premium,23-02-23,43230.0,24.4,2260.78,1,0,Upi,0
+C11053,Female,32.0,Jaipur,Premium,22-06-23,89267.0,28.6,1721.95,1,1,Bank Transfer,0
+C10408,Female,38.0,Jaipur,Premium,31-01-24,45154.0,21.7,1751.34,4,0,Upi,0
+C10710,Female,32.0,Jaipur,Standard,03-07-22,59380.0,6.8,3758.97,3,1,Debit Card,0
+C10507,Male,32.0,Delhi,Premium,28-12-22,30060.0,30.0,1345.99,1,1,Debit Card,0
+C10935,Male,35.0,Jaipur,Premium,04-06-21,45054.0,17.8,691.98,3,1,Upi,0
+C10504,Female,44.0,Pune,Premium,23-07-21,33903.0,20.7,4274.58,2,1,Upi,0
+C10712,Female,40.0,Pune,Premium,12-02-25,60767.0,27.7,2904.32,1,3,Upi,0
+C10347,Male,46.0,Udaipur,Premium,31-05-21,29973.0,64.4,6044.68,2,2,Credit Card,0
+C10386,Male,41.0,Delhi,Standard,26-02-22,24363.0,,1854.75,1,0,Credit Card,0
+C10000,Male,51.0,Pune,Premium,28-12-24,38930.0,39.9,2945.63,2,0,Upi,0
+C10360,Female,39.0,Udaipur,Basic,30-05-25,70438.0,8.8,2074.99,2,1,Credit Card,0
+C11166,Male,29.0,Ahmedabad,Basic,23-08-22,116930.0,32.4,2640.87,5,0,Upi,0
+C10475,Female,28.0,Jodhpur,Basic,08-08-25,39634.0,14.2,6312.26,2,1,Debit Card,0
+C10894,Male,42.0,Udaipur,Basic,16-08-24,69188.0,2.2,2930.89,5,0,Upi,0
+C10798,Female,44.0,Jaipur,Basic,25-07-23,42908.0,26.0,2906.57,4,1,,1
+C10172,Male,30.0,Pune,Premium,21-03-25,56738.0,30.9,1906.34,1,0,Bank Transfer,0
+C10450,Male,35.0,Jaipur,Premium,07-04-22,32949.0,34.8,4302.95,2,0,Debit Card,0
+C10125,Male,43.0,Pune,Basic,02-09-23,73448.0,6.4,4514.74,1,2,Credit Card,0
+C10722,Female,27.0,Delhi,Basic,06-10-21,43013.0,7.9,1121.42,2,0,Debit Card,0
+C10530,Male,49.0,Jaipur,Basic,17-08-21,36275.0,21.3,4463.2,0,1,Debit Card,0
+C10090,Male,35.0,Udaipur,Premium,28-01-24,31908.0,13.1,3954.3,2,1,Upi,0
+C11194,Female,19.0,Ahmedabad,Premium,16-11-23,69423.0,48.4,3094.66,1,2,Credit Card,1
+C10181,Female,42.0,Ahmedabad,Basic,31-05-24,88216.0,29.6,2521.75,6,1,Credit Card,1
+C10695,Female,35.0,Udaipur,Basic,26-12-23,71110.0,37.3,2956.92,2,2,Credit Card,1
+C10414,Male,57.0,Udaipur,Premium,24-04-22,107218.0,12.9,814.19,3,1,Debit Card,0
+C10251,Female,35.0,Pune,Basic,23-05-21,120333.0,10.3,3140.38,3,2,Credit Card,0
+C10069,Male,32.0,Udaipur,Basic,07-02-22,21867.0,3.7,2977.3,5,1,Upi,1
+C10131,Male,40.0,Jaipur,Basic,23-07-24,51436.0,6.8,1726.26,3,1,Upi,0
+C10300,Male,25.0,Udaipur,Basic,11-05-24,27511.0,19.8,3203.71,4,1,Upi,0
+C10706,Male,29.0,Jaipur,Premium,08-03-24,79310.0,15.8,,2,3,Debit Card,1
+C10326,Female,24.0,Ahmedabad,Premium,20-08-23,43464.0,18.9,1134.87,1,0,Credit Card,0
+C10830,Male,30.0,Udaipur,Premium,19-10-21,60285.0,35.5,2085.38,0,2,Bank Transfer,0
+C10499,Female,19.0,Ahmedabad,Basic,27-02-23,16553.0,40.4,2725.29,2,1,Upi,0
+C11174,Female,35.0,Pune,Standard,25-03-23,27723.0,8.4,1967.78,5,2,Credit Card,1
+C10979,Male,25.0,Jaipur,Basic,12-08-21,57008.0,5.5,2371.7,1,1,Credit Card,0
+C10495,Female,32.0,Pune,Basic,19-11-22,151144.0,16.6,1765.27,1,2,Bank Transfer,1
+C10338,Female,39.0,Ahmedabad,Premium,11-06-21,44989.0,83.6,1151.87,1,0,Credit Card,0
+C10421,Male,35.0,Jaipur,Premium,25-10-23,101277.0,5.9,2150.08,1,0,Credit Card,0
+C10164,Male,27.0,Udaipur,Premium,26-09-24,47309.0,30.4,4671.67,0,1,Credit Card,0
+C10028,Female,59.0,Jodhpur,Premium,07-10-21,26913.0,7.8,1864.22,1,0,Upi,0
+C10516,Female,24.0,Udaipur,Basic,11-05-24,44711.0,26.6,2574.45,2,1,Credit Card,0
+C10193,Male,36.0,Delhi,Basic,16-01-22,17107.0,18.9,2833.04,2,2,Debit Card,0
+C10826,Male,34.0,Jaipur,Standard,27-12-21,57537.0,9.4,1392.33,2,0,Upi,0
+C10169,Female,37.0,Ahmedabad,Premium,27-10-22,25344.0,10.8,900.64,3,0,Debit Card,0
+C11118,Male,28.0,Jodhpur,Premium,not_available,59796.0,29.2,1656.86,1,2,Upi,0
+C10652,Female,38.0,Jaipur,Premium,25-09-21,53823.0,11.5,1681.22,3,0,Upi,0
+C10173,Male,39.0,Udaipur,Standard,18-08-23,20527.0,9.3,4619.6,2,0,Upi,0
+C10518,Male,48.0,Ahmedabad,Basic,30-01-22,27878.0,,1539.31,2,0,Upi,0
+C10980,Male,28.0,Ahmedabad,Premium,26-01-25,55777.0,23.3,3398.14,5,1,Bank Transfer,0
+C10741,Female,22.0,Mumbai,Premium,03-02-24,74010.0,40.5,2224.59,5,1,Upi,0
+C10491,Female,46.0,Udaipur,Basic,26-11-25,43883.0,26.0,3489.16,1,0,Upi,0
+C10073,Male,39.0,Udaipur,Premium,24-06-24,53669.0,37.9,1022.4,5,0,Bank Transfer,0
+C11033,Male,36.0,Delhi,Basic,15-03-22,53335.0,31.6,5241.42,4,0,Bank Transfer,0
+C10587,Female,18.0,Mumbai,Premium,21-03-21,33507.0,12.6,2383.67,5,0,Upi,1
+C10657,Female,48.0,Ahmedabad,Premium,02-11-25,34233.0,2.3,-500.0,0,1,Upi,0
+C10234,Male,35.0,Jaipur,Premium,25-07-25,77823.0,15.6,5920.52,2,3,Credit Card,0
+C10214,Female,27.0,Pune,Basic,12-01-23,35650.0,7.3,3904.09,0,1,Upi,0
+C11010,Female,39.0,Jaipur,Basic,15-01-23,41562.0,45.0,3509.0,4,3,Credit Card,0
+C10132,Female,41.0,Delhi,Premium,10-04-24,61479.0,48.8,3537.87,5,1,Upi,0
+C10823,Male,35.0,Delhi,Basic,13-08-22,36282.0,5.1,706.16,5,3,Credit Card,1
+C10889,Female,41.0,Pune,Basic,31-08-22,30261.0,8.8,2305.74,3,0,Upi,0
+C11002,Male,53.0,Udaipur,Premium,22-06-22,50483.0,27.6,4809.12,2,1,Debit Card,1
+C10185,Female,36.0,Jodhpur,Basic,27-03-22,,3.6,3836.63,2,1,Credit Card,0
+C10041,Male,40.0,Jaipur,Basic,22-11-23,49770.0,9.7,1604.58,3,0,Bank Transfer,0
+C10108,Male,27.0,Jodhpur,Basic,16-07-24,54497.0,13.0,2950.8,2,1,Credit Card,0
+C10905,Female,32.0,Udaipur,Basic,06-03-24,43288.0,34.7,3610.17,1,2,Bank Transfer,0
+C10568,Male,44.0,Udaipur,Premium,15-06-23,41722.0,7.2,2805.48,1,1,Bank Transfer,0
+C11045,Female,42.0,Jodhpur,Basic,24-01-21,88437.0,3.0,2100.46,2,1,Upi,0
+C10483,Male,41.0,Jaipur,Basic,15-04-24,50818.0,30.8,2764.21,3,1,Credit Card,0
+C10468,Female,24.0,Mumbai,Basic,24-06-25,57658.0,25.8,2113.09,4,0,Upi,0
+C10024,Male,35.0,Jodhpur,Basic,06-05-23,19780.0,27.7,2852.25,1,2,Credit Card,0
+C11003,Female,41.0,Ahmedabad,Basic,11-06-22,45088.0,12.6,2323.03,2,0,Bank Transfer,1
+C10717,Male,24.0,Jaipur,Basic,19-06-24,57586.0,51.4,2427.66,3,0,Upi,0
+C10971,Male,42.0,Jodhpur,Basic,19-11-23,71524.0,26.3,1283.83,4,2,Debit Card,0
+C11043,Male,50.0,Jaipur,Premium,14-08-23,87131.0,4.4,5006.89,1,1,Debit Card,0
+C10366,Male,57.0,Pune,Premium,04-02-22,44056.0,20.0,6079.88,3,0,Credit Card,0
+C10997,Male,55.0,Jaipur,Standard,21-05-24,94046.0,23.3,538.88,5,3,Upi,0
+C11085,Male,31.0,Udaipur,Premium,30-09-22,84353.0,4.0,3258.32,2,1,Upi,0
+C10383,Female,35.0,Mumbai,Basic,12-09-25,50691.0,11.2,2884.01,3,1,Credit Card,0
+C10454,Male,29.0,Udaipur,Premium,24-01-25,69998.0,,1439.38,2,1,Upi,0
+C10264,Male,36.0,Jaipur,Premium,10-02-24,47543.0,10.1,2777.11,3,2,Credit Card,0
+C10669,Male,34.0,Mumbai,Premium,18-10-25,26961.0,13.1,4278.77,2,4,Debit Card,1
+C10232,Female,35.0,Delhi,Basic,18-04-23,36346.0,2.5,2591.42,0,1,Upi,0
+C10444,Male,21.0,Jaipur,Standard,26-07-23,51977.0,7.6,918.3,4,2,Bank Transfer,0
+C10395,Female,21.0,Udaipur,Standard,23-02-22,57250.0,10.2,5422.84,3,0,Debit Card,0
+C10836,Female,36.0,Jaipur,Basic,12-09-23,107304.0,55.7,1897.2,2,0,Upi,0
+C10176,Male,38.0,Udaipur,Premium,13-09-24,84195.0,,2382.09,0,2,Credit Card,0
+C10018,Female,35.0,Jaipur,Premium,25-11-23,77627.0,13.2,3576.15,0,3,Debit Card,0
+C11083,Female,27.0,Jaipur,Basic,25-07-24,50627.0,50.7,2327.69,0,0,Upi,0
+C10745,Female,47.0,Delhi,Standard,08-07-24,16847.0,9.6,307.66,1,0,,0
+C10867,Female,35.0,Mumbai,Standard,25-12-24,45814.0,4.3,3010.28,2,0,Credit Card,0
+C10595,Female,26.0,Mumbai,Premium,31-07-25,56839.0,40.9,5152.59,2,1,Debit Card,0
+C10061,Male,25.0,Jaipur,Premium,13-06-24,53383.0,11.1,2012.81,0,2,Upi,0
+C10272,Male,37.0,Udaipur,Premium,26-05-23,52209.0,18.3,3763.63,3,1,Credit Card,0
+C11158,Female,24.0,Jaipur,Premium,27-12-24,52108.0,18.9,1747.46,1,0,Credit Card,0
+C10278,Male,49.0,Mumbai,Standard,20-07-25,20747.0,39.6,2757.67,4,3,Credit Card,1
+C11186,Male,35.0,Mumbai,Premium,18-12-23,63162.0,10.0,1229.23,5,0,Upi,0
+C10368,Male,35.0,Jodhpur,Basic,12-09-23,156245.0,8.2,1457.89,2,1,Credit Card,1
+C10945,Female,34.0,Mumbai,Basic,04-12-21,40214.0,19.7,4965.16,3,3,Upi,0
+C10872,Female,27.0,Udaipur,Standard,09-03-23,36059.0,4.7,1591.4,3,0,Credit Card,0
+C10916,Female,51.0,Udaipur,Standard,08-02-24,83954.0,36.2,1336.35,2,2,Upi,0
+C10760,Female,35.0,Ahmedabad,Basic,15-06-22,38640.0,8.4,1194.86,3,0,Credit Card,0
+C10847,Female,41.0,Ahmedabad,Premium,27-09-24,44954.0,,2174.21,3,0,Debit Card,0
+C10547,Male,43.0,Jaipur,Standard,17-01-22,63226.0,19.2,934.65,3,1,Credit Card,0
+C10938,Female,21.0,Jodhpur,Basic,09-11-23,99485.0,18.7,2317.08,2,1,Bank Transfer,1
+C10688,Female,35.0,Udaipur,Basic,27-06-22,47545.0,20.3,1976.44,4,2,Debit Card,0
+C10967,Male,59.0,Udaipur,Standard,03-10-25,85566.0,22.1,3541.46,2,0,Debit Card,0
+C10456,Male,35.0,Jodhpur,Premium,25-09-21,73458.0,6.5,2386.15,2,1,Upi,0
+C10393,Male,33.0,Pune,Basic,24-12-22,22607.0,8.4,1872.27,1,3,Credit Card,1
+C10675,Female,35.0,Udaipur,Premium,07-02-22,59210.0,23.3,1113.96,2,2,Credit Card,1
+C11092,Male,35.0,Jaipur,Basic,13-12-22,39751.0,22.7,6299.99,1,1,Upi,0
+C10419,Male,47.0,Delhi,Standard,19-04-24,46320.0,34.8,2504.76,1,0,Bank Transfer,0
+C10375,Female,30.0,Mumbai,Premium,20-06-25,74009.0,21.7,2259.2,0,0,Upi,0
+C10412,Female,46.0,Pune,Basic,17-02-25,41496.0,41.7,2132.74,4,2,Credit Card,0
+C10074,Female,35.0,Udaipur,Standard,20-01-24,34557.0,7.3,3291.48,2,0,Upi,0
+C11198,Female,46.0,Jaipur,Basic,17-07-23,50183.0,41.7,3623.18,3,1,Credit Card,1
+C10919,Female,40.0,Jodhpur,Standard,22-07-24,45301.0,37.2,4114.74,1,0,Upi,0
+C10500,Female,51.0,Jodhpur,Premium,03-02-22,62295.0,63.8,2393.0,3,0,Debit Card,0
+C10852,Female,53.0,Udaipur,Premium,04-10-23,46097.0,3.7,3116.09,3,0,Credit Card,0
+C10616,Female,35.0,Mumbai,Basic,26-05-24,50561.0,51.2,2308.68,0,0,Bank Transfer,0
+C10114,Female,33.0,Pune,Premium,30-05-24,49752.0,9.8,2880.37,1,1,Bank Transfer,0
+C10417,Female,47.0,Jaipur,Basic,20-05-21,31264.0,71.2,1721.64,2,0,Upi,0
+C10601,Female,35.0,Jodhpur,Basic,18-04-23,54790.0,31.2,2651.11,2,2,Upi,0
+C10604,Male,30.0,Udaipur,Basic,01-11-22,44180.0,8.9,1513.27,2,2,Debit Card,1
+C10089,Female,24.0,Jaipur,Basic,28-07-21,49272.0,31.1,2625.38,1,1,Bank Transfer,0
+C10968,Female,31.0,Jodhpur,Standard,12-03-25,56118.0,25.7,2519.52,4,3,Credit Card,1
+C11181,Male,26.0,Udaipur,Standard,09-11-25,49297.0,43.5,965.26,3,1,Upi,0
+C10498,Male,27.0,Delhi,Premium,09-07-23,24145.0,32.0,3280.6,0,0,Credit Card,0
+C10934,Male,37.0,Pune,Premium,01-10-21,38775.0,17.6,2790.94,1,3,Credit Card,0
+C10941,Female,33.0,Jaipur,Standard,23-07-22,25164.0,50.1,1970.86,1,2,Upi,0
+C10939,Female,36.0,Ahmedabad,Basic,11-12-21,42545.0,13.3,3456.65,1,0,Bank Transfer,0
+C10011,Female,36.0,Udaipur,Standard,23-11-22,98932.0,8.9,2834.99,2,1,Debit Card,0
+C10396,Female,21.0,Delhi,Premium,15-01-22,71822.0,5.0,2199.03,5,1,Debit Card,1
+C10879,Female,55.0,Jodhpur,Premium,28-12-21,41530.0,18.0,2341.56,1,0,Debit Card,0
+C10555,Female,51.0,Mumbai,Basic,03-08-23,33342.0,12.2,3054.62,3,2,Bank Transfer,0
+C10042,Female,41.0,Delhi,Premium,26-01-21,49802.0,34.5,3344.38,0,1,Credit Card,0
+C10167,Female,38.0,Jaipur,Basic,06-02-22,46479.0,49.0,1626.35,2,0,Upi,0
+C10416,Female,30.0,Jodhpur,Basic,16-06-21,26254.0,33.3,1278.18,3,1,Upi,0
+C10576,Male,49.0,Ahmedabad,Basic,05-01-21,69453.0,7.0,2011.69,3,2,Bank Transfer,0
+C10267,Male,42.0,Udaipur,Basic,12-08-24,58738.0,32.8,,3,0,Credit Card,0
+C10859,Female,32.0,Jaipur,Basic,06-12-21,33420.0,15.9,5189.39,4,1,Upi,0
+C10426,Female,18.0,Jaipur,Basic,01-03-24,74100.0,39.7,2161.73,2,0,Bank Transfer,0
+C10690,Female,45.0,Jodhpur,Basic,23-12-25,53388.0,24.1,1204.22,3,0,Upi,0
+C10544,Female,32.0,Udaipur,Premium,10-11-23,42008.0,19.2,2168.22,0,1,Upi,0
+C11155,Female,25.0,Ahmedabad,Premium,23-12-23,46430.0,76.8,5117.45,3,0,Bank Transfer,0
+C10674,Male,38.0,Ahmedabad,Premium,22-08-21,35135.0,7.0,3590.56,1,0,Credit Card,1
+C10689,Female,23.0,Udaipur,Basic,08-01-25,35067.0,10.6,4251.24,3,0,Bank Transfer,0
+C11087,Male,32.0,Jaipur,Basic,23-07-24,20664.0,4.7,5740.06,3,3,Bank Transfer,0
+C10046,Female,53.0,Udaipur,Premium,20-10-21,37341.0,38.7,2883.82,4,0,Upi,0
+C10159,Male,36.0,Jaipur,Premium,22-12-24,38775.0,12.6,2939.13,1,2,Upi,0
+C10942,Male,28.0,Pune,Standard,21-10-21,50886.0,50.0,5361.12,1,0,Upi,0
+C10257,Male,50.0,Pune,Basic,16-04-22,31936.0,47.4,3260.5,4,3,Upi,0
+C10902,Female,35.0,Jaipur,Premium,27-02-24,24186.0,25.4,1859.75,2,2,Upi,0
+C10335,Female,52.0,Mumbai,Premium,26-03-24,39321.0,21.9,2766.19,4,0,Debit Card,0
+C10015,Male,32.0,Jaipur,Basic,18-08-24,52056.0,4.4,2690.21,4,0,Upi,1
+C10961,Female,23.0,Udaipur,Basic,19-04-21,28668.0,5.6,2427.95,1,3,Bank Transfer,1
+C10324,Male,35.0,Jaipur,Basic,30-11-24,52561.0,13.4,2847.42,5,1,Bank Transfer,0
+C10768,Female,26.0,Udaipur,Premium,07-11-25,36543.0,36.3,4986.76,4,0,Upi,0
+C10607,Female,38.0,Udaipur,Premium,16-04-21,27867.0,9.1,1589.62,2,3,Debit Card,0
+C11148,Male,35.0,Udaipur,Standard,24-06-22,50005.0,30.4,3492.66,2,0,Credit Card,0
+C11195,Female,35.0,Jaipur,Premium,12-08-22,98431.0,12.6,4601.3,4,1,Upi,0
+C10780,Female,39.0,Ahmedabad,Basic,25-08-23,43693.0,17.4,2537.65,1,0,Bank Transfer,0
+C10222,Female,38.0,Ahmedabad,Basic,16-11-25,-10000.0,42.7,3557.02,2,1,Credit Card,0
+C10179,Male,19.0,Jaipur,Premium,01-10-23,,4.5,1597.9,0,3,Upi,0
+C10099,Male,35.0,Udaipur,Standard,13-08-21,53731.0,15.9,932.85,3,1,Debit Card,0
+C10757,Female,49.0,Jaipur,Premium,19-07-23,132008.0,33.9,1249.07,6,0,Upi,0
+C10521,Female,35.0,Mumbai,Basic,03-07-23,32332.0,40.8,6339.12,3,0,Upi,0
+C10761,Female,35.0,Ahmedabad,Basic,29-04-21,50018.0,6.1,4848.91,3,0,Upi,0
+C10022,Female,46.0,Jaipur,Standard,31-12-22,48929.0,,6381.02,0,1,Debit Card,0
+C10356,Female,37.0,Udaipur,Premium,21-09-25,28057.0,25.8,2877.07,5,1,Upi,0
+C10733,Female,34.0,Jaipur,Standard,13-12-24,78420.0,30.8,1433.38,4,1,Credit Card,0
+C11024,Female,21.0,Pune,Basic,13-01-21,21207.0,65.1,3097.79,2,1,Credit Card,0
+C11144,Male,23.0,Udaipur,Basic,17-04-23,19335.0,11.0,4065.48,2,0,Debit Card,0
+C10611,Male,46.0,Ahmedabad,Premium,11-12-25,87271.0,38.3,2155.66,5,0,Upi,0
+C11050,Male,21.0,Udaipur,Basic,30-09-22,49026.0,25.7,3605.62,3,0,Credit Card,0
+C10340,Male,51.0,Jodhpur,Premium,31-10-21,31676.0,,2314.88,1,0,Bank Transfer,1
+C10431,Female,39.0,Jodhpur,Premium,17-11-22,25677.0,4.3,4277.66,2,0,Debit Card,0
+C11199,Male,33.0,Pune,Premium,26-11-23,18957.0,12.7,,5,0,Upi,0
+C10217,Male,35.0,Jodhpur,Standard,09-01-21,39928.0,13.9,1103.81,4,0,Upi,0
+C10203,Female,43.0,Jaipur,Standard,21-12-21,48546.0,21.6,2500.76,2,2,Bank Transfer,0
+C10965,Male,34.0,Pune,Standard,31-12-25,51603.0,31.9,4904.82,3,1,Credit Card,0
+C10983,Female,26.0,Udaipur,Premium,30-07-25,67359.0,18.7,2826.48,1,1,Upi,0
+C10093,Female,45.0,Udaipur,Premium,24-06-21,34967.0,6.5,1825.1,4,1,Upi,0
+C10849,Male,33.0,Jodhpur,Basic,25-05-25,34431.0,9.6,3922.46,2,2,Debit Card,0
+C10068,Male,49.0,Jaipur,Premium,20-08-23,38089.0,31.9,832.98,7,0,,1
+C10988,Female,47.0,Jodhpur,Standard,26-03-25,-10000.0,5.7,4876.83,5,1,,0
+C10284,Female,33.0,Delhi,Standard,16-07-24,57369.0,42.7,1785.14,1,2,Debit Card,0
+C10696,Female,41.0,Jaipur,Basic,29-11-24,52400.0,17.4,2933.9,4,0,Bank Transfer,0
+C10085,Male,29.0,Jaipur,Basic,01-09-24,30111.0,27.0,5241.98,3,3,Upi,1
+C10434,Female,35.0,Delhi,Premium,12-12-23,46487.0,18.2,2882.59,1,0,Credit Card,0
+C10846,Male,35.0,Jodhpur,Premium,07-01-23,28724.0,13.3,2999.13,1,1,Upi,0
+C10153,Male,52.0,Udaipur,Premium,07-07-24,36881.0,13.7,4505.68,5,3,Credit Card,1
+C10075,Male,28.0,Udaipur,Basic,06-04-23,70394.0,14.1,2527.82,2,1,Upi,1
+C11074,Female,35.0,Jaipur,Premium,18-12-22,30137.0,7.3,900.36,1,1,Credit Card,0
+C10789,Female,32.0,Pune,Basic,13-02-25,36710.0,9.7,1003.22,2,0,Upi,0
+C10580,Female,38.0,Jaipur,Premium,07-07-21,28987.0,17.8,1851.4,5,1,Upi,0
+C10446,Male,40.0,Jaipur,Basic,08-10-22,70075.0,13.5,5405.9,1,1,Upi,0
+C10703,Female,35.0,Ahmedabad,Basic,30-01-24,55091.0,2.5,3371.25,6,1,Upi,0
+C10188,Female,31.0,Jodhpur,Standard,not_available,57740.0,12.6,2100.89,1,0,Bank Transfer,1
+C10271,Male,27.0,Jodhpur,Standard,28-05-21,44959.0,14.8,2344.36,2,0,Credit Card,0
+C10236,Female,29.0,Jaipur,Premium,02-05-23,49796.0,63.0,3534.34,0,0,Credit Card,0
+C10487,Male,36.0,Mumbai,Premium,20-07-21,55712.0,17.2,5533.68,1,4,Credit Card,0
+C11192,Female,28.0,Udaipur,Premium,01-08-22,52790.0,9.1,2483.17,2,0,Upi,0
+C10559,Female,44.0,Jaipur,Basic,27-04-22,31220.0,10.4,2799.81,0,1,Credit Card,0
+C10117,Male,30.0,Pune,Basic,20-01-25,34327.0,41.7,1501.81,3,1,,1
+C10637,Female,30.0,Udaipur,Basic,17-02-24,42926.0,14.3,4952.85,4,0,Credit Card,0
+C11109,Male,18.0,Udaipur,Standard,27-05-23,25011.0,17.1,752.17,3,1,Bank Transfer,1
+C10801,Male,34.0,Pune,Standard,10-11-24,37186.0,16.1,1937.66,2,2,Upi,0
+C10512,Male,35.0,Jodhpur,Basic,24-05-25,40619.0,7.8,2445.06,3,2,Upi,0
+C10633,Female,41.0,Delhi,Basic,25-09-22,41663.0,12.7,1584.85,0,2,Credit Card,0
+C10834,Female,34.0,Pune,Basic,11-09-21,23839.0,33.2,3023.87,1,2,,0
+C11047,Male,30.0,Ahmedabad,Premium,22-06-22,31719.0,3.7,1921.88,4,2,Bank Transfer,1
+C10909,Male,36.0,Udaipur,Premium,19-12-25,54873.0,15.5,1861.32,2,2,Bank Transfer,0
+C10126,Male,28.0,Jaipur,Premium,27-07-22,75817.0,48.2,1505.7,1,2,Debit Card,1
+C10790,Male,30.0,Jaipur,Premium,10-12-22,24993.0,28.7,1408.8,2,0,Credit Card,0
+C10829,Male,28.0,Pune,Premium,24-02-21,46234.0,3.7,3383.85,4,2,Debit Card,0
+C10116,Male,29.0,Delhi,Standard,13-08-21,73972.0,41.0,1016.23,4,0,Debit Card,0
+C10473,Female,24.0,Pune,Basic,10-11-22,31894.0,19.5,6095.31,2,1,Upi,1
+C10740,Male,26.0,Ahmedabad,Premium,02-06-24,50462.0,2.4,4942.4,3,2,Upi,1
+C11042,Female,53.0,Jaipur,Basic,25-02-22,32555.0,24.2,6435.44,3,1,Bank Transfer,0
+C10057,Male,23.0,Jaipur,Standard,02-01-21,39568.0,23.7,,1,1,Upi,0
+C10603,Female,34.0,Udaipur,Premium,15-10-24,58803.0,30.5,4468.75,3,0,Credit Card,0
+C10786,Male,43.0,Jaipur,Basic,21-07-21,57749.0,9.8,1611.48,3,0,Debit Card,0
+C10119,Female,24.0,Ahmedabad,Standard,07-10-21,37584.0,20.6,797.92,3,1,Credit Card,0
+C10656,Male,31.0,Pune,Standard,29-03-24,51745.0,24.3,3904.63,3,0,Credit Card,0
+C10962,Male,19.0,Udaipur,Basic,15-05-21,52658.0,19.2,4217.67,1,0,Upi,0
+C10982,Male,27.0,Delhi,Basic,11-11-24,46899.0,11.0,2840.05,3,0,Upi,0
+C10105,Male,40.0,Pune,Standard,09-12-22,143114.0,10.6,4662.38,2,0,Upi,0
+C10635,Female,39.0,Ahmedabad,Standard,07-04-21,42825.0,12.5,3328.94,0,2,,0
+C10369,Female,35.0,Mumbai,Basic,05-02-23,50774.0,6.3,3039.83,2,2,Upi,0
+C10268,Female,23.0,Mumbai,Standard,16-04-24,38371.0,26.4,4358.7,2,2,Upi,0
+C10655,Female,26.0,Pune,Premium,25-09-21,60211.0,10.1,2289.0,3,2,Credit Card,1
+C10819,Male,32.0,Mumbai,Premium,23-07-21,69608.0,18.2,3125.61,0,3,Debit Card,0
+C10822,Female,23.0,Jodhpur,Premium,11-11-23,52002.0,5.3,4181.98,3,1,Bank Transfer,0
+C10349,Male,28.0,Pune,Premium,16-02-21,41163.0,6.9,630.91,5,2,Credit Card,0
+C10773,Male,32.0,Delhi,Premium,12-08-23,29616.0,23.3,2040.16,7,0,Debit Card,0
+C10195,Male,44.0,Udaipur,Basic,05-01-21,82001.0,,3673.13,2,1,Upi,0
+C10102,Female,53.0,Jodhpur,Premium,16-01-22,25230.0,22.0,691.2,4,2,Upi,0
+C10004,Male,38.0,Pune,Standard,13-04-21,44466.0,42.5,-500.0,3,2,Bank Transfer,0
+C10619,Female,40.0,Pune,Basic,02-03-23,53069.0,,343.65,3,1,Upi,1
+C10571,Male,41.0,Udaipur,Premium,23-05-21,33979.0,37.0,2309.42,3,2,Bank Transfer,0
+C10052,Male,45.0,Ahmedabad,Premium,30-01-25,29013.0,24.8,1644.24,6,2,Bank Transfer,1
+C10263,Female,36.0,Udaipur,Standard,03-07-22,92240.0,38.7,1024.34,3,2,Credit Card,0
+C11125,Male,48.0,Jaipur,Basic,30-09-21,57271.0,121.6,2927.66,1,3,Upi,0
+C10443,Male,31.0,Pune,Premium,05-02-23,74881.0,21.0,,4,0,Upi,0
+C10782,Male,46.0,Delhi,Basic,18-06-22,70616.0,40.5,1839.33,4,2,Bank Transfer,0
+C10837,Female,27.0,Udaipur,Premium,27-07-22,66235.0,10.9,2913.16,0,0,Upi,0
+C10903,Male,26.0,Ahmedabad,Premium,23-08-23,,15.3,2712.1,4,0,Bank Transfer,0
+C10691,Female,25.0,Delhi,Premium,29-03-22,42392.0,26.0,1634.79,6,5,Credit Card,1
+C10304,Female,38.0,Ahmedabad,Basic,04-07-24,34073.0,27.7,985.67,2,3,Credit Card,0
+C10341,Male,37.0,Pune,Basic,18-01-24,66899.0,16.0,1925.98,1,0,Credit Card,0
+C10924,Female,29.0,Jaipur,Standard,30-05-22,72568.0,22.6,2526.41,2,2,Credit Card,0
+C10313,Female,27.0,Delhi,Premium,23-07-25,20012.0,29.8,1885.11,4,1,Upi,0
+C10149,Female,35.0,Delhi,Basic,30-05-23,54087.0,15.2,2245.59,5,1,Debit Card,0
+C10124,Male,21.0,Delhi,Premium,13-09-22,31069.0,9.3,1314.82,1,5,Credit Card,0
+C10574,Male,22.0,Mumbai,Basic,24-05-22,49790.0,67.1,1898.58,1,1,Upi,0
+C10697,Female,22.0,Udaipur,Basic,02-06-23,36306.0,9.8,1974.11,1,1,Upi,0
+C10664,Male,33.0,Jodhpur,Premium,03-12-23,64175.0,32.0,1705.22,1,3,Upi,0
+C10050,Male,32.0,Delhi,Basic,12-08-23,24277.0,9.2,1954.79,1,2,Upi,0
+C10917,Female,31.0,Ahmedabad,Basic,28-05-25,48971.0,32.8,3012.72,4,1,Upi,1
+C10726,Male,25.0,Udaipur,Standard,13-04-24,51269.0,23.1,1887.38,3,2,,1
+C10799,Male,20.0,Udaipur,Premium,25-12-25,44186.0,12.3,960.8,2,1,Credit Card,1
+C10833,Female,40.0,Udaipur,Basic,24-02-23,44746.0,2.6,3543.8,4,2,Upi,1
+C10353,Male,35.0,Jaipur,Basic,19-08-21,51482.0,23.9,2515.94,3,0,Credit Card,0
+C11185,Female,42.0,Jodhpur,Standard,30-03-24,113825.0,27.5,1193.92,3,2,Credit Card,1
+C10142,Female,44.0,Udaipur,Premium,08-07-25,35223.0,,1790.22,1,1,Debit Card,0
+C10470,Female,42.0,Jaipur,Premium,17-09-22,44536.0,21.9,2016.29,4,0,Credit Card,0
+C10987,Female,27.0,Jodhpur,Basic,08-08-25,76758.0,1.9,1623.65,3,2,Upi,0
+C10653,Female,21.0,Jodhpur,Basic,02-05-22,71104.0,17.6,1877.74,2,2,Credit Card,1
+C10399,Female,40.0,Jodhpur,Basic,02-05-23,72028.0,24.4,2805.92,4,0,Credit Card,0
+C10976,Female,51.0,Jaipur,Basic,08-07-22,58636.0,2.2,1402.41,2,3,Upi,1
+C10320,Female,27.0,Jaipur,Basic,16-12-25,44045.0,8.3,1132.75,3,2,Debit Card,1
+C10019,Male,43.0,Mumbai,Basic,15-08-23,22418.0,40.8,594.41,8,0,Upi,1
+C10684,Female,39.0,Udaipur,Basic,11-07-25,45549.0,22.4,2739.88,3,0,Upi,0
+C10035,Female,28.0,Jaipur,Premium,18-10-21,25421.0,,2303.03,3,1,Upi,0
+C10824,Male,26.0,Jaipur,Basic,06-05-25,56840.0,3.7,3407.43,0,1,Debit Card,0
+C10505,Male,41.0,Jodhpur,Standard,15-03-24,36027.0,13.9,2702.94,2,1,Credit Card,0
+C10827,Female,33.0,Udaipur,Basic,07-12-25,31487.0,36.8,5361.57,2,1,Upi,0
+C11103,Female,55.0,Pune,Basic,19-12-21,54811.0,13.4,3458.21,2,1,,0
+C10407,Female,31.0,Udaipur,Standard,24-02-25,44638.0,3.9,906.43,3,1,Credit Card,1
+C10817,Male,38.0,Mumbai,Premium,13-05-22,22777.0,18.1,2747.7,4,2,Bank Transfer,0
+C10866,Female,33.0,Jaipur,Premium,18-05-25,39426.0,38.4,-500.0,4,2,Credit Card,0
+C10537,Female,38.0,Jodhpur,Premium,13-06-22,72004.0,11.2,3697.76,5,2,Credit Card,1
+C10758,Male,30.0,Delhi,Premium,29-09-22,53457.0,49.8,2201.33,6,0,Credit Card,0
+C11101,Female,44.0,Delhi,Standard,19-11-25,26642.0,22.7,2170.58,2,2,Debit Card,0
+C10952,Female,43.0,Udaipur,Premium,17-09-25,25883.0,40.8,1846.94,3,2,Upi,0
+C10038,Male,28.0,Jaipur,Standard,07-02-23,29280.0,5.0,2958.3,3,0,Upi,0
+C10175,Male,38.0,Ahmedabad,Standard,29-05-23,30112.0,50.5,2686.62,0,0,Credit Card,0
+C10245,Female,27.0,Delhi,Basic,04-12-21,39399.0,9.8,2731.36,0,1,Upi,0
+C10810,Male,31.0,Jodhpur,Premium,10-08-25,49615.0,37.7,1611.25,2,4,Upi,1
+C11117,Male,32.0,Jodhpur,Basic,28-05-23,44293.0,16.2,1847.33,2,1,Bank Transfer,0
+C11178,Female,30.0,Jodhpur,Basic,25-09-21,15116.0,36.3,2020.04,5,0,Upi,0
+C10784,Male,32.0,Udaipur,Basic,06-06-21,27851.0,11.1,1338.49,3,2,Credit Card,1
+C10489,Female,24.0,Jodhpur,Basic,13-01-23,24211.0,30.1,1802.07,5,0,Upi,0
+C10154,Female,18.0,Mumbai,Basic,08-10-21,44638.0,7.3,327.71,2,2,Upi,0
+C10638,Female,44.0,Pune,Standard,31-12-21,39409.0,21.1,2890.69,3,0,Upi,0
+C10662,Male,35.0,Udaipur,Basic,11-04-21,79874.0,17.2,3653.88,4,0,,0
+C10853,Male,31.0,Delhi,Premium,06-06-22,69678.0,30.0,1453.35,3,1,Credit Card,0
+C10287,Male,23.0,Udaipur,Basic,03-02-24,36135.0,28.5,2578.54,4,0,Debit Card,1
+C10625,Female,31.0,Ahmedabad,Basic,02-06-23,35634.0,11.1,5610.44,3,1,Bank Transfer,0
+C11159,Female,36.0,Jaipur,Premium,24-08-24,93321.0,9.6,3358.19,3,2,Debit Card,0
+C10685,Male,50.0,Udaipur,Standard,26-05-23,52841.0,13.7,1828.68,3,2,Bank Transfer,0
+C11048,Female,25.0,Udaipur,Premium,13-05-25,43761.0,100.9,2955.38,3,2,Credit Card,0
+C10930,Male,37.0,Delhi,Basic,21-04-21,45975.0,38.0,2712.92,3,2,Debit Card,1
+C10569,Male,27.0,Udaipur,Basic,16-05-25,18845.0,7.9,5718.39,1,1,Credit Card,0
+C11176,Male,38.0,Delhi,Basic,03-10-25,67751.0,31.3,4628.85,5,2,Bank Transfer,0
+C10734,Male,35.0,Udaipur,Premium,14-05-24,35181.0,29.1,1736.18,0,0,Credit Card,1
+C10792,Female,53.0,Jaipur,Premium,30-03-22,28977.0,38.4,3360.82,2,4,Upi,1
+C10017,Male,53.0,Ahmedabad,Basic,10-04-25,25179.0,15.6,5662.94,2,1,Credit Card,0
+C10127,Female,25.0,Pune,Premium,04-05-22,45963.0,8.6,522.09,1,0,Upi,0
+C10322,Male,30.0,Ahmedabad,Basic,12-03-22,54014.0,11.1,,2,3,Bank Transfer,1
+C10255,Male,31.0,Jodhpur,Standard,13-09-25,68174.0,26.2,779.41,0,0,Credit Card,0
+C11005,Female,41.0,Mumbai,Premium,30-09-24,35595.0,4.5,1368.33,2,3,Credit Card,1
+C10927,Male,44.0,Mumbai,Premium,21-05-22,26098.0,18.5,4123.69,4,0,Upi,0
+C10034,Female,21.0,Pune,Basic,22-03-24,48864.0,37.9,912.8,0,2,Upi,1
+C10190,Male,35.0,Jodhpur,Basic,10-04-25,78373.0,7.3,2584.9,0,3,,0
+C10115,Male,41.0,Pune,Premium,28-07-24,72381.0,17.8,1777.08,2,0,Bank Transfer,0
+C10151,Male,28.0,Jaipur,Premium,27-04-25,47328.0,57.6,1119.91,3,0,Upi,0
+C10948,Female,46.0,Udaipur,Basic,18-12-22,33694.0,13.5,2951.68,3,0,Upi,0
+C10606,Male,38.0,Jaipur,Premium,12-01-25,36092.0,16.0,2564.19,3,0,Upi,0
+C10180,Male,27.0,Ahmedabad,Basic,03-04-24,43682.0,36.6,2069.57,2,2,Upi,0
+C10301,Male,24.0,Udaipur,Standard,24-06-25,56309.0,23.8,,4,1,Upi,1
+C10496,Female,34.0,Jaipur,Standard,21-01-25,28941.0,7.6,4363.55,4,2,Upi,1
+C10348,Female,45.0,Jodhpur,Basic,16-08-22,39655.0,21.2,3174.6,5,2,Credit Card,0
+C11067,Female,42.0,Mumbai,Basic,01-03-22,40208.0,13.9,3295.58,3,1,Bank Transfer,0
+C10036,Female,38.0,Delhi,Premium,21-07-23,27883.0,9.8,1757.82,0,1,Debit Card,0
+C10744,Female,29.0,Pune,Premium,11-04-25,55158.0,16.1,,3,2,Debit Card,0
+C11114,Male,31.0,Udaipur,Premium,18-12-23,62899.0,6.5,1428.56,5,0,Debit Card,0
+C11019,Female,40.0,Pune,Premium,26-04-25,82306.0,46.8,2431.86,2,0,Upi,0
+C10517,Male,19.0,Udaipur,Premium,29-10-22,40861.0,8.2,977.27,2,1,Upi,0
+C10372,Female,56.0,Mumbai,Standard,10-05-24,86752.0,15.8,5796.8,0,1,Credit Card,0
+C10045,Male,40.0,Jodhpur,Basic,16-12-23,64036.0,12.8,1639.93,4,1,Credit Card,0
+C10476,Female,35.0,Pune,Premium,12-01-23,19319.0,18.5,1406.51,5,0,Bank Transfer,1
+C10157,Male,31.0,Udaipur,Basic,30-04-24,42106.0,14.7,3189.44,3,3,Credit Card,0
+C11079,Male,50.0,Pune,Premium,19-08-25,60135.0,42.7,2707.8,0,1,Upi,0
+C10171,Male,49.0,Delhi,Premium,19-12-24,62348.0,7.0,2459.9,2,1,Debit Card,0
+C10016,Female,48.0,Udaipur,Premium,02-06-21,80420.0,20.4,1252.95,4,2,Upi,1
+C10511,Male,43.0,Udaipur,Premium,18-05-23,,8.0,1380.04,1,2,Credit Card,0
+C10048,Male,32.0,Jaipur,Premium,18-08-21,36547.0,18.3,2652.86,2,0,Debit Card,0
+C10191,Female,36.0,Delhi,Basic,24-04-25,52369.0,4.3,2465.79,3,0,Upi,1
+C10546,Male,49.0,Udaipur,Standard,27-11-23,27285.0,23.7,1753.23,2,1,Debit Card,0
+C10515,Female,39.0,Jaipur,Premium,08-06-24,35521.0,20.3,2753.82,2,2,Credit Card,0
+C10658,Female,49.0,Udaipur,Premium,14-01-21,27947.0,15.9,3254.95,2,2,Upi,0
+C11000,Female,39.0,Udaipur,Basic,13-02-25,51736.0,14.4,2058.93,4,1,Upi,1
+C10828,Female,36.0,Udaipur,Basic,14-02-24,111701.0,26.9,2848.43,3,4,Credit Card,0
+C11035,Male,37.0,Jodhpur,Premium,27-10-21,60364.0,12.3,5232.72,1,4,Credit Card,0
+C10480,Female,33.0,Ahmedabad,Basic,29-07-23,21269.0,9.7,2564.48,4,0,Debit Card,0
+C10959,Female,32.0,Ahmedabad,Premium,31-07-24,41761.0,19.0,5363.46,3,1,Upi,0
+C11161,Female,28.0,Jaipur,Basic,19-11-25,41476.0,18.1,2660.17,3,0,Debit Card,0
+C10283,Female,28.0,Udaipur,Premium,18-03-24,43229.0,20.7,854.56,0,0,Upi,0
+C11061,Male,33.0,Jaipur,Premium,06-06-21,35023.0,21.4,1780.85,0,2,Credit Card,0
+C10797,Female,29.0,Udaipur,Premium,05-07-22,57848.0,22.5,7222.62,1,2,Upi,0
+C11001,Female,43.0,Pune,Basic,29-06-21,56911.0,10.5,5167.41,3,4,Bank Transfer,0
+C10225,Female,31.0,Udaipur,Premium,17-02-25,46386.0,39.8,1695.73,3,3,Upi,1
+C10026,Male,35.0,Delhi,Standard,23-04-25,77208.0,90.6,2300.95,3,1,Bank Transfer,0
+C10282,Male,24.0,Jodhpur,Basic,06-03-25,22723.0,13.6,2614.7,2,2,Credit Card,1
+C11182,Female,42.0,Udaipur,Premium,08-08-22,105809.0,2.3,2085.45,0,0,Credit Card,0
+C10437,Male,23.0,Pune,Basic,25-08-21,40795.0,43.2,1643.73,3,1,Credit Card,0
+C10459,Female,37.0,Delhi,Basic,12-02-22,35077.0,18.8,3519.48,1,1,Credit Card,0
+C10364,Female,46.0,Mumbai,Premium,09-01-24,76145.0,13.1,2590.44,4,0,Upi,0
+C10229,Female,39.0,Delhi,Premium,10-11-23,32332.0,18.8,1918.55,1,3,Upi,1
+C10037,Female,35.0,Jaipur,Standard,11-03-24,32922.0,10.3,2028.6,4,2,Debit Card,0
+C10749,Female,35.0,Pune,Basic,30-12-23,34914.0,26.7,3901.84,1,1,Credit Card,0
+C10374,Female,33.0,Delhi,Premium,11-06-25,94858.0,13.8,4277.52,2,0,Credit Card,0
+C10469,Male,48.0,Pune,Basic,11-10-23,25267.0,8.0,1754.46,1,1,Bank Transfer,1
+C10882,Female,26.0,Delhi,Standard,12-05-24,37078.0,17.4,4621.03,3,0,Credit Card,0
+C11134,Female,31.0,Jodhpur,Basic,05-01-21,18850.0,12.2,3463.38,3,1,Upi,0
+C10687,Female,32.0,Udaipur,Premium,19-05-24,45376.0,5.1,2510.22,4,1,Credit Card,0
+C10032,Female,28.0,Mumbai,Premium,27-08-23,29344.0,9.1,1936.29,2,0,Credit Card,1
+C10639,Male,22.0,Jodhpur,Premium,23-12-25,29522.0,52.3,4897.91,2,0,Upi,0
+C11070,Female,45.0,Mumbai,Basic,20-12-21,,17.3,3630.31,3,1,Bank Transfer,0
+C10194,Male,30.0,Jaipur,Basic,29-06-25,31048.0,28.9,4119.28,2,3,Credit Card,0
+C11138,Male,51.0,Jodhpur,Standard,25-08-25,72582.0,24.2,2494.95,3,0,Debit Card,0
+C11146,Male,25.0,Pune,Basic,29-04-25,54849.0,22.0,2743.82,3,1,Bank Transfer,0
+C11015,Male,35.0,Delhi,Basic,19-07-24,42837.0,26.9,3367.23,2,0,Upi,0
+C10503,Female,35.0,Jodhpur,Premium,28-12-21,46924.0,46.9,2177.06,4,1,Credit Card,1
+C10915,Male,36.0,Jaipur,Standard,03-09-21,52141.0,28.4,2813.07,2,1,Credit Card,0
+C11032,Male,20.0,Mumbai,Basic,22-01-22,50791.0,1.4,2110.73,3,2,Credit Card,0
+C11128,Female,32.0,Udaipur,Basic,13-09-25,44981.0,30.4,4815.26,1,1,Credit Card,0
+C11120,Male,38.0,Udaipur,Premium,09-10-23,68265.0,53.0,2068.39,1,2,Upi,0
+C10800,Female,42.0,Ahmedabad,Basic,10-10-23,11418.0,25.2,2054.1,4,3,Credit Card,0
+C10579,Female,48.0,Jaipur,Standard,28-04-24,21842.0,22.2,2334.58,1,2,Credit Card,0
+C10160,Male,48.0,Jaipur,Standard,19-03-23,82161.0,39.8,,2,3,Bank Transfer,0
+C11169,Male,30.0,Pune,Basic,12-09-22,46738.0,23.0,1113.36,2,0,Upi,0
+C10680,Male,27.0,Jaipur,Basic,16-09-21,53425.0,17.7,1843.26,3,0,Credit Card,0
+C10956,Male,24.0,Jaipur,Standard,21-12-25,23353.0,28.3,5629.4,8,1,Upi,0
+C10162,Male,42.0,Pune,Premium,05-03-22,27852.0,7.8,1841.37,0,0,Upi,0
+C10821,Male,32.0,Mumbai,Basic,05-10-22,129743.0,49.7,747.53,3,1,Credit Card,0
+C10705,Female,46.0,Jodhpur,Basic,11-10-24,49123.0,24.1,3226.0,1,0,Debit Card,0
+C11049,Female,45.0,Udaipur,Standard,16-02-23,21192.0,16.0,1294.85,0,0,Bank Transfer,0
+C10877,Male,33.0,Delhi,Premium,23-12-21,,27.6,3643.54,2,1,Upi,0
+C10895,Female,28.0,Delhi,Basic,28-01-25,47897.0,12.0,958.27,1,2,Debit Card,0
+C10913,Female,43.0,Ahmedabad,Standard,04-06-23,80883.0,12.6,1213.3,2,1,Upi,0
+C10152,Male,46.0,Jodhpur,Basic,17-06-25,75218.0,36.1,5401.71,2,0,Upi,0
+C11175,Male,35.0,Jaipur,Premium,27-02-24,36268.0,52.0,3975.88,3,1,Credit Card,0
+C11046,Male,35.0,Delhi,Premium,01-11-25,58204.0,3.1,1366.17,5,0,Upi,0
+C10509,Female,36.0,Jaipur,Basic,11-05-23,33012.0,21.3,1048.96,1,1,Bank Transfer,0
+C10111,Female,35.0,Delhi,Basic,09-11-25,29080.0,5.7,,5,1,Debit Card,1
+C10226,Female,43.0,Delhi,Standard,28-09-21,79468.0,20.5,4409.37,5,1,Credit Card,0
+C11036,Male,31.0,Pune,Standard,22-12-22,57708.0,27.7,2035.1,3,2,Debit Card,1
+C10103,Male,29.0,Udaipur,Premium,04-08-25,66677.0,6.1,1333.12,2,1,Bank Transfer,1
+C10586,Female,46.0,Udaipur,Basic,06-06-21,18171.0,22.0,2377.6,2,1,Upi,0
+C11093,Male,24.0,Ahmedabad,Basic,17-07-22,42222.0,11.6,1631.81,1,3,Credit Card,1
+C10053,Male,42.0,Ahmedabad,Premium,15-03-23,,12.1,3634.74,1,1,Credit Card,0
+C10403,Female,22.0,Mumbai,Standard,03-09-23,26104.0,4.4,1989.2,3,0,Upi,1
+C10207,Female,20.0,Jaipur,Standard,08-03-24,48076.0,33.5,1132.91,5,0,Credit Card,0
+C11167,Female,19.0,Pune,Basic,15-10-23,45814.0,16.7,958.34,1,0,Credit Card,0
+C10008,Male,27.0,Mumbai,Basic,03-09-21,19097.0,7.3,1930.13,4,2,Upi,1
+C11014,Female,35.0,Delhi,Basic,10-12-24,64887.0,59.1,1676.98,2,3,Debit Card,0
+C10452,Male,30.0,Jodhpur,Basic,23-11-22,17147.0,17.7,1828.92,1,1,Debit Card,0
+C10253,Male,42.0,Udaipur,Premium,19-10-22,,44.0,5151.13,5,1,Bank Transfer,0
+C10896,Female,42.0,Delhi,Basic,06-09-22,29000.0,42.0,3669.69,4,2,Credit Card,0
+C11081,Male,35.0,Ahmedabad,Premium,25-01-21,83205.0,5.0,1768.73,2,1,Upi,0
+C10880,Female,46.0,Jodhpur,Premium,01-06-24,52091.0,25.7,2509.55,0,1,Credit Card,0
+C11165,Male,34.0,Mumbai,Basic,05-02-24,41240.0,21.7,4051.57,3,1,Credit Card,0
+C10623,Male,35.0,Jodhpur,Standard,19-02-25,87072.0,33.4,1365.93,6,0,Upi,0
+C10345,Female,33.0,Jodhpur,Basic,26-11-23,74362.0,30.9,2385.61,5,3,Upi,1
+C11062,Female,41.0,Ahmedabad,Basic,21-02-21,35196.0,55.7,1299.66,3,2,Debit Card,0
+C10262,Female,33.0,Ahmedabad,Basic,25-12-23,46757.0,20.7,2418.85,3,1,Credit Card,0
+C10150,Male,38.0,Pune,Basic,19-11-24,102529.0,38.3,4508.52,4,2,Bank Transfer,0
+C10472,Female,36.0,Mumbai,Premium,06-08-25,60696.0,26.1,522.56,3,4,Bank Transfer,1
+C10640,Male,45.0,Udaipur,Basic,27-11-24,81820.0,24.7,1934.42,2,5,Credit Card,0
+C11162,Male,29.0,Pune,Basic,29-01-25,49449.0,49.9,2188.7,3,1,Upi,0
+C10550,Male,31.0,Delhi,Basic,05-03-22,35818.0,,2831.08,3,2,Credit Card,0
+C10928,Male,35.0,Jaipur,Premium,04-06-21,,10.0,2712.31,2,0,Upi,0
+C10488,Male,23.0,Ahmedabad,Premium,18-06-23,46921.0,25.5,2653.85,2,2,Debit Card,0
+C11113,Female,33.0,Udaipur,Premium,12-11-25,23427.0,18.9,682.48,0,1,Bank Transfer,0
+C10146,Male,24.0,Delhi,Premium,09-05-25,54920.0,5.0,734.88,3,1,Bank Transfer,0
+C10402,Male,38.0,Jodhpur,Basic,01-05-23,,46.1,1964.84,4,0,Bank Transfer,0
+C10954,Female,36.0,Udaipur,Standard,22-10-22,63924.0,29.4,787.11,2,1,Upi,0
+C11157,Female,37.0,Udaipur,Premium,10-10-25,79351.0,17.7,4067.98,4,2,Credit Card,0
+C10659,Female,47.0,Delhi,Standard,01-10-23,29767.0,23.8,2438.52,2,2,Upi,1
+C10463,Female,35.0,Jodhpur,Premium,16-09-21,44919.0,46.7,1031.08,1,0,,0
+C10608,Male,27.0,Pune,Basic,11-01-24,32250.0,22.6,1561.11,2,0,Upi,0
+C10143,Male,35.0,Ahmedabad,Premium,09-11-24,68427.0,35.9,5192.82,5,0,Upi,0
+C10751,Female,38.0,Jodhpur,Premium,23-03-22,41856.0,28.8,1064.83,7,5,Upi,0
+C10981,Female,41.0,Jodhpur,Premium,21-01-21,37615.0,14.9,2808.22,3,1,Upi,0
+C10197,Female,42.0,Pune,Basic,25-10-23,40431.0,36.4,3167.62,2,0,Bank Transfer,0
+C10883,Female,35.0,Mumbai,Basic,08-01-21,28620.0,19.1,6436.06,2,1,Credit Card,0
+C10279,Male,32.0,Udaipur,Premium,28-05-22,32156.0,9.5,3561.25,2,3,Bank Transfer,0
+C10293,Female,28.0,Udaipur,Premium,01-12-24,17450.0,40.1,5987.77,1,1,Credit Card,0
+C11121,Male,45.0,Jaipur,Basic,25-10-25,67581.0,31.3,2881.91,1,2,Upi,0
+C10400,Female,38.0,Udaipur,Premium,26-05-22,38627.0,24.3,1970.55,2,0,Upi,0
+C10122,Male,42.0,Mumbai,Basic,30-12-22,45786.0,35.5,4815.46,5,1,Debit Card,0
+C10202,Female,27.0,Jaipur,Basic,07-10-25,58661.0,18.6,2844.56,3,1,Bank Transfer,0
+C10835,Male,36.0,Udaipur,Standard,07-05-22,40416.0,9.0,2761.64,2,1,Bank Transfer,0
+C10246,Female,23.0,Udaipur,Premium,15-11-21,57305.0,5.9,2224.33,2,0,Upi,0
+C11172,Female,42.0,Udaipur,Standard,30-12-22,28865.0,4.7,5508.34,2,0,Debit Card,0
+C11160,Male,38.0,Jaipur,Premium,18-05-25,25555.0,6.4,1317.41,3,0,Credit Card,0
+C10384,Male,40.0,Delhi,Basic,10-04-21,63338.0,29.7,3422.45,1,0,Upi,0
+C10854,Male,26.0,Udaipur,Basic,17-09-25,66457.0,27.2,3114.42,2,1,Debit Card,0
+C10219,Female,32.0,Jodhpur,Premium,13-12-22,53540.0,20.9,1808.0,2,1,Credit Card,0
+C10641,Male,27.0,Mumbai,Standard,05-10-23,23633.0,16.8,2714.44,1,1,Credit Card,0
+C10001,Female,35.0,Delhi,Basic,14-08-23,35809.0,28.9,2894.33,3,0,Debit Card,0
+C10112,Male,37.0,Delhi,Basic,18-02-22,86735.0,17.5,9346.72,1,2,Debit Card,0
+C10698,Female,28.0,Jodhpur,Standard,29-07-22,33621.0,44.4,1317.87,1,3,Upi,1
+C10951,Male,24.0,Mumbai,Basic,26-03-21,17977.0,25.0,1159.31,7,0,Credit Card,1
+C11111,Male,28.0,Ahmedabad,Basic,08-07-23,61996.0,5.0,5561.94,6,3,Debit Card,1
+C10441,Female,35.0,Udaipur,Premium,04-12-23,35932.0,36.1,2541.91,5,2,Upi,0
+C10663,Male,34.0,Jaipur,Premium,26-07-22,64235.0,84.6,4669.32,6,4,Credit Card,0
+C10317,Male,23.0,Jodhpur,Premium,26-06-22,25299.0,8.9,1052.35,2,2,Bank Transfer,0
+C10648,Male,21.0,Mumbai,Premium,02-04-22,43634.0,4.7,2042.47,3,2,Upi,0
+C10709,Male,20.0,Pune,Basic,29-02-24,58176.0,45.0,3824.22,0,1,Debit Card,0
+C10972,Female,32.0,Jaipur,Premium,29-01-22,27799.0,44.6,3390.64,3,0,Upi,0
+C10627,Male,48.0,Ahmedabad,Standard,11-10-21,11633.0,13.2,3093.14,2,1,Upi,0
+C10632,Male,40.0,Jaipur,Basic,12-10-25,24843.0,7.3,3144.64,3,2,Debit Card,1
+C11139,Female,35.0,Ahmedabad,Basic,16-05-25,77673.0,10.6,3304.15,3,2,Credit Card,0
+C10795,Female,48.0,Mumbai,Basic,05-02-22,47379.0,25.0,5371.46,1,1,Upi,0
+C10645,Male,35.0,Udaipur,Premium,14-11-21,44593.0,13.4,2488.37,4,2,Credit Card,0
+C11012,Male,42.0,Udaipur,Premium,19-02-25,75690.0,20.7,3025.39,4,1,Upi,0
+C10556,Female,31.0,Delhi,Standard,11-10-25,33501.0,5.7,2527.69,3,2,Credit Card,0
+C10681,Male,35.0,Jaipur,Premium,10-06-25,43003.0,48.4,3587.39,0,2,Debit Card,0
+C10577,Male,18.0,Udaipur,Basic,30-07-21,52974.0,7.1,1853.15,3,0,Debit Card,0
+C10524,Male,26.0,Mumbai,Premium,18-10-22,34172.0,73.8,1299.81,1,1,Credit Card,0
+C11059,Male,34.0,Jaipur,Basic,29-04-22,38624.0,8.2,2070.37,2,0,Upi,0
+C10540,Male,36.0,Udaipur,Basic,08-08-21,41732.0,14.2,3148.98,3,1,Credit Card,0
+C10748,Female,27.0,Jaipur,Standard,28-03-23,73267.0,22.6,4346.59,2,0,Bank Transfer,0
+C11142,Male,35.0,Mumbai,Standard,12-05-22,31174.0,10.2,,0,0,Credit Card,0
+C10484,Male,37.0,Jaipur,Basic,14-04-21,24787.0,20.3,4825.63,2,2,Debit Card,1
+C10095,Female,25.0,Jodhpur,Basic,04-03-21,20852.0,35.2,1309.74,3,4,Upi,1
+C11020,Male,35.0,Jaipur,Premium,06-02-24,47184.0,15.5,2332.33,1,0,Bank Transfer,0
+C10563,Male,58.0,Jaipur,Premium,30-08-25,50937.0,16.7,1832.02,2,1,Debit Card,1
+C10742,Female,30.0,Ahmedabad,Premium,29-04-25,16615.0,36.4,1616.88,0,1,Upi,0
+C10863,Female,24.0,Udaipur,Premium,06-06-21,64504.0,22.1,2359.12,2,1,Upi,1
+C10891,Female,60.0,Jaipur,Premium,08-08-25,45185.0,4.3,4079.45,3,0,Credit Card,0
+C11038,Female,41.0,Delhi,Premium,27-03-24,37704.0,36.4,,6,3,Upi,1
+C10206,Female,52.0,Pune,Basic,25-09-25,58678.0,6.0,1225.76,4,2,Bank Transfer,0
+C10392,Male,41.0,Udaipur,Premium,20-07-25,32925.0,8.5,4010.74,2,2,Credit Card,1
+C10794,Male,26.0,Udaipur,Premium,15-01-22,22070.0,20.6,2330.78,1,0,Debit Card,0
+C10870,Female,33.0,Ahmedabad,Premium,27-03-24,79493.0,19.8,2121.72,4,1,Bank Transfer,0
+C10397,Female,42.0,Udaipur,Basic,23-05-22,57133.0,12.3,1629.85,1,0,,0
+C10766,Female,36.0,Jaipur,Basic,08-06-22,62630.0,3.1,3440.41,2,1,Upi,0
+C11028,Female,45.0,Delhi,Premium,27-04-25,34798.0,36.0,1984.65,4,0,Credit Card,0
+C10642,Male,52.0,Delhi,Standard,10-09-22,35086.0,25.6,4991.09,2,1,Upi,1
+C10612,Female,48.0,Jodhpur,Standard,10-08-23,33538.0,34.8,3374.63,3,1,Upi,0
+C10960,Female,32.0,Ahmedabad,Basic,13-09-25,40593.0,19.4,710.7,1,1,Credit Card,1
+C10725,Female,24.0,Udaipur,Premium,02-12-24,47287.0,29.9,1123.55,3,1,Upi,0
+C10683,Female,40.0,Ahmedabad,Basic,05-01-25,22579.0,29.4,914.47,3,0,Bank Transfer,0
+C10098,Male,35.0,Jodhpur,Basic,28-11-24,70065.0,33.5,4195.53,0,2,Credit Card,0
+C10804,Female,28.0,Mumbai,Premium,23-10-22,40032.0,12.3,2408.21,7,2,Upi,1
+C10406,Female,35.0,Udaipur,Standard,03-04-21,73831.0,8.7,1110.7,0,0,Debit Card,0
+C10502,Female,23.0,Pune,Basic,27-04-21,30634.0,20.4,3148.31,1,1,Bank Transfer,0
+C11071,Female,25.0,Delhi,Premium,01-07-25,42555.0,20.5,1973.9,4,2,Upi,0
+C11056,Male,33.0,Jaipur,Basic,23-09-25,63983.0,27.4,3987.91,2,0,Upi,0
+C10929,Female,39.0,Jodhpur,Basic,12-02-25,86382.0,14.7,3532.14,4,0,Credit Card,1
+C10779,Female,28.0,Udaipur,Standard,19-03-22,34677.0,0.7,605.82,2,2,Credit Card,1
+C10200,Female,35.0,Udaipur,Basic,07-01-24,75089.0,29.4,2134.38,2,1,Credit Card,0
+C10134,Female,47.0,Jodhpur,Basic,23-05-22,40695.0,33.9,1515.74,4,2,Upi,0
+C11051,Female,38.0,Pune,Basic,16-12-25,33051.0,26.7,4530.13,5,1,Credit Card,0
+C10040,Male,35.0,Mumbai,Premium,08-10-22,52943.0,25.9,336.21,3,0,Credit Card,0
+C11017,Female,36.0,Ahmedabad,Premium,14-08-24,17357.0,12.4,1220.04,3,2,Debit Card,0
+C10230,Female,36.0,Ahmedabad,Standard,21-02-25,35037.0,9.8,3701.0,4,0,Debit Card,0
+C10378,Female,36.0,Delhi,Basic,23-11-24,50872.0,8.9,1616.74,0,0,Debit Card,0
+C10288,Male,48.0,Jodhpur,Premium,11-04-22,67748.0,10.4,1879.68,5,3,Credit Card,1
+C10418,Female,38.0,Pune,Premium,04-04-21,40524.0,15.9,4047.83,4,2,Credit Card,0
+C10391,Female,31.0,Delhi,Standard,16-04-22,75150.0,40.0,3663.31,5,2,Bank Transfer,0
+C10592,Male,31.0,Pune,Premium,22-03-25,25918.0,7.6,2593.17,1,3,Upi,0
+C11086,Male,31.0,Jaipur,Premium,24-12-21,26678.0,26.9,2099.08,2,1,,1
+C10647,Male,39.0,Udaipur,Standard,22-05-21,29394.0,23.7,851.06,1,1,Credit Card,0
+C10520,Male,42.0,Ahmedabad,Premium,03-01-25,29979.0,12.3,2334.93,4,2,Upi,1
+C10064,Male,40.0,Jaipur,Basic,14-01-21,51843.0,5.0,4148.43,3,2,Bank Transfer,0
+C10014,Male,42.0,Mumbai,Basic,20-09-23,70595.0,58.1,1758.02,3,1,Bank Transfer,0
+C11064,Female,30.0,Delhi,Premium,14-08-25,,33.0,1578.78,1,1,Credit Card,0
+C10492,Female,26.0,Ahmedabad,Basic,20-08-22,35455.0,8.6,3073.34,3,0,Upi,0
+C10379,Female,26.0,Udaipur,Basic,02-01-25,34122.0,26.8,2672.78,2,1,Debit Card,0
+C10187,Male,37.0,Delhi,Basic,07-12-21,42517.0,41.1,3587.42,3,1,Credit Card,0
+C10763,Female,35.0,Udaipur,Basic,02-09-21,56256.0,22.1,4214.89,3,1,,0
+C10216,Female,50.0,Jaipur,Basic,01-09-21,35421.0,22.6,2659.06,4,1,Upi,0
+C10791,Female,32.0,Udaipur,Premium,30-04-25,39338.0,32.9,2901.16,2,0,Bank Transfer,0
+C11076,Male,28.0,Mumbai,Basic,13-06-22,84689.0,11.4,2685.35,1,1,Bank Transfer,0
+C10878,Female,35.0,Jaipur,Basic,18-12-22,45008.0,35.0,3143.68,5,1,Debit Card,0
+C10337,Female,35.0,Delhi,Premium,08-02-25,111830.0,4.9,1693.85,2,2,Bank Transfer,1
+C10719,Male,32.0,Jodhpur,Standard,30-05-23,28176.0,7.2,2859.15,2,1,Upi,0
+C10295,Female,32.0,Jaipur,Basic,05-03-23,28898.0,21.7,1907.63,1,0,Credit Card,0
+C11016,Male,50.0,Mumbai,Basic,13-05-24,98104.0,10.2,7508.44,3,1,Credit Card,0
+C10455,Female,21.0,Jaipur,Premium,08-02-23,21456.0,38.8,5532.24,4,1,Credit Card,0
+C10815,Male,35.0,Udaipur,Standard,14-12-25,50344.0,12.6,855.34,3,0,Credit Card,0
+C10269,Female,46.0,Jodhpur,Standard,05-02-23,71872.0,11.0,3890.64,3,3,Credit Card,0
+C10995,Male,47.0,Udaipur,Premium,03-04-22,110893.0,35.7,2395.2,0,1,Bank Transfer,0
+C10201,Male,38.0,Jaipur,Premium,15-06-22,,78.0,5617.6,2,1,Bank Transfer,0
+C10161,Male,35.0,Ahmedabad,Standard,14-12-21,,43.3,2838.43,1,3,,0
+C10729,Male,28.0,Jaipur,Premium,10-03-25,36115.0,8.3,728.3,1,1,Debit Card,0
+C10401,Male,27.0,Udaipur,Premium,08-06-25,42102.0,13.3,4296.15,1,1,Credit Card,0
+C10702,Male,28.0,Jaipur,Premium,31-01-25,,19.6,839.48,2,0,Credit Card,1
+C11129,Female,27.0,Udaipur,Premium,13-05-21,74071.0,24.3,3787.06,2,0,Bank Transfer,0
+C10565,Female,35.0,Jaipur,Basic,01-09-24,66768.0,3.4,2380.47,2,0,Debit Card,0
+C11021,Male,35.0,Pune,Basic,29-09-22,51559.0,48.0,7283.71,2,1,Upi,0
+C11025,Female,30.0,Mumbai,Premium,16-12-22,32569.0,11.5,3298.74,3,0,Credit Card,0
+C11104,Female,28.0,Udaipur,Standard,28-01-25,46867.0,4.0,3060.28,0,1,Upi,0
+C10205,Female,36.0,Jodhpur,Premium,24-10-22,101979.0,16.2,909.16,3,1,Upi,0
+C10775,Female,20.0,Delhi,Standard,16-10-24,24438.0,30.2,3505.4,2,1,Debit Card,0
+C10508,Female,51.0,Udaipur,Premium,29-06-25,32595.0,43.7,1294.87,4,1,Debit Card,0
+C10091,Male,30.0,Pune,Premium,01-12-22,27866.0,16.3,583.63,2,1,Credit Card,0
+C10897,Male,43.0,Mumbai,Premium,20-11-22,26148.0,31.1,2113.43,0,2,Upi,0
+C10564,Male,31.0,Udaipur,Premium,30-03-21,79432.0,4.8,5531.31,2,1,Upi,0
+C10776,Male,41.0,Udaipur,Standard,02-02-23,69097.0,12.6,1149.61,1,1,Credit Card,0
+C10241,Male,37.0,Jodhpur,Premium,09-07-25,22059.0,12.2,3469.73,2,1,Credit Card,0
+C10013,Female,46.0,Ahmedabad,Standard,29-12-23,30802.0,14.8,4965.86,3,1,Credit Card,1
+C10315,Female,38.0,Udaipur,Premium,23-05-25,48085.0,26.9,3636.63,2,1,Upi,0
+C10600,Female,33.0,Udaipur,Premium,22-09-23,33903.0,21.6,1827.66,3,1,Upi,0
+C10387,Male,40.0,Jodhpur,Basic,05-10-22,54346.0,27.5,5903.73,3,1,Debit Card,0
+C10166,Female,20.0,Jodhpur,Premium,29-07-23,42755.0,8.7,3967.93,2,2,Upi,0
+C10840,Male,42.0,Jaipur,Premium,19-08-23,30940.0,11.3,3516.34,3,2,Bank Transfer,0
+C10020,Female,27.0,Udaipur,Premium,05-11-23,39527.0,42.6,1589.32,8,0,Credit Card,0
+C10646,Male,35.0,Delhi,Standard,17-01-22,45441.0,27.3,5933.85,1,0,Credit Card,0
+C11154,Male,39.0,Mumbai,Standard,not_available,43339.0,50.3,773.8,2,0,Bank Transfer,0
+C10831,Male,41.0,Jodhpur,Standard,11-12-23,31593.0,11.9,,4,2,Credit Card,1
+C10562,Female,39.0,Jaipur,Basic,15-04-23,57253.0,22.6,3815.8,3,0,Upi,0
+C10686,Male,24.0,Delhi,Premium,31-03-25,20917.0,30.4,2720.0,3,1,Debit Card,0
+C10957,Female,22.0,Udaipur,Standard,15-08-21,32669.0,28.9,3356.8,4,2,Upi,0
+C10189,Female,35.0,Jodhpur,Premium,16-11-24,66200.0,3.7,840.16,1,1,Credit Card,1
+C10975,Female,44.0,Jaipur,Premium,13-01-21,88022.0,32.3,3632.94,1,0,Upi,0
+C10699,Male,24.0,Pune,Basic,29-12-24,27887.0,12.6,2189.22,1,2,Credit Card,0
+C10510,Female,35.0,Pune,Premium,13-08-24,54432.0,28.2,2529.64,5,0,Upi,0
+C11082,Male,57.0,Mumbai,Basic,07-03-22,93737.0,,3909.92,2,2,Upi,0
+C10856,Female,18.0,Pune,Premium,13-01-21,44390.0,21.7,3702.24,1,2,Debit Card,0
+C10747,Male,20.0,Pune,Premium,27-07-22,53389.0,6.7,2343.17,3,3,Credit Card,0
+C10252,Male,37.0,Jodhpur,Standard,29-09-25,108642.0,31.6,3507.37,6,2,Upi,1
+C10021,Male,42.0,Ahmedabad,Premium,04-02-24,54186.0,13.0,4652.26,4,1,Credit Card,0
+C11184,Female,30.0,Jaipur,Premium,20-05-23,14035.0,7.7,4356.12,4,0,Bank Transfer,0
+C10276,Female,49.0,Jodhpur,Standard,13-08-25,69288.0,11.0,3265.37,2,1,Upi,0
+C10955,Male,38.0,Delhi,Basic,13-11-24,53475.0,38.6,2118.58,1,2,Upi,0
+C10385,Male,23.0,Jaipur,Premium,28-05-25,64736.0,20.9,1913.39,3,1,Debit Card,0
+C10805,Female,45.0,Jaipur,Premium,28-09-24,30431.0,13.7,2546.06,1,0,Bank Transfer,0
+C10343,Male,35.0,Delhi,Basic,31-03-24,63250.0,1.8,4244.22,5,2,Upi,0
+C10769,Male,41.0,Jodhpur,Standard,09-04-25,40538.0,5.1,2284.9,3,0,Upi,0
+C10130,Female,30.0,Jaipur,Premium,06-05-24,,15.1,2159.68,2,0,Bank Transfer,1
+C10871,Female,21.0,Delhi,Standard,23-04-24,37884.0,6.0,2729.15,5,2,Upi,1
+C11123,Female,28.0,Jaipur,Premium,26-09-21,33427.0,4.5,1498.27,0,2,Credit Card,1
+C10087,Male,27.0,Jaipur,Premium,24-05-21,57998.0,9.5,3689.92,2,2,Upi,1
+C10330,Female,38.0,Ahmedabad,Standard,20-09-23,25828.0,18.4,1998.59,4,2,Credit Card,1
+C10466,Male,37.0,Mumbai,Premium,09-11-25,60452.0,12.3,1090.84,1,2,Credit Card,1
+C10121,Female,21.0,Jaipur,Premium,29-11-23,57314.0,23.9,4302.4,3,0,Upi,0
+C11044,Female,24.0,Mumbai,Basic,31-08-23,44247.0,43.5,2659.94,3,1,Credit Card,0
+C11095,Female,19.0,Jodhpur,Basic,25-01-25,64157.0,5.4,2445.75,2,2,Bank Transfer,1
+C11130,Female,22.0,Jaipur,Standard,17-07-23,47821.0,7.7,1333.17,5,1,Debit Card,0
+C10860,Male,43.0,Udaipur,Basic,09-09-24,61889.0,32.4,3400.4,5,0,Credit Card,1
+C11126,Male,39.0,Jaipur,Premium,08-09-24,38626.0,22.3,1402.04,2,1,Credit Card,0
